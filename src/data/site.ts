@@ -27,14 +27,14 @@ export const company = {
   tagline: 'Out-of-home that the whole city stops for',
   founded: 2019,
   email: 'info@adprobd.com',
-  phone: '+880 1958-503753',
-  phoneHref: '+8801958503753',
+  phone: '+880 1763-924619',
+  phoneHref: '+8801763924619',
   /**
    * The number in the shape wa.me wants: country code, no plus, no spaces.
    * No separate WhatsApp line is known, so this is the office mobile — the
    * same number a caller dials — until someone tells us otherwise.
    */
-  whatsapp: '8801958503753',
+  whatsapp: '8801763924619',
   // Sentence case, as a postal address is written on an envelope. The deck
   // shouted these in capitals and the footer was repeating it.
   corporateAddress:
@@ -570,7 +570,7 @@ export interface Faq {
 export const faqs: Faq[] = [
   {
     q: 'How is a billboard priced in Bangladesh?',
-    a: 'A digital site is priced per minute of screen time, so what you pay depends on the location, the screen size, how many minutes a day you take and how long the campaign runs. Rates move with demand and season, which is why we quote rather than publish them — call +880 1958-503753 or send the cities and dates and you will have a written price, production and mounting included, within one working day.',
+    a: 'A digital site is priced per minute of screen time, so what you pay depends on the location, the screen size, how many minutes a day you take and how long the campaign runs. Rates move with demand and season, which is why we quote rather than publish them — call +880 1763-924619 or send the cities and dates and you will have a written price, production and mounting included, within one working day.',
   },
   {
     q: 'What is the difference between a static and a digital billboard?',

@@ -19,7 +19,7 @@ export interface BriefHandle {
 }
 
 const DEFAULT_TO = 'info@adprobd.com';
-const DEFAULT_WA = '8801958503753';
+const DEFAULT_WA = '8801763924619';
 
 /** The brief's lines, in the order the office reads them. */
 const LINES: Array<[label: string, field: string]> = [
