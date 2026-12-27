@@ -5,6 +5,8 @@ import { boardMetaDescription, sizeWords } from './src/build/boardCopy';
 import { faqArticles } from './src/data/faq';
 import { buildCta, buildFaqArticle, buildFaqHub, faqPath } from './src/build/faqPages';
 import { articles } from './src/data/articles';
+import { cases } from './src/data/cases';
+import { WORK_HUB, buildCase, buildWorkHub, casePath } from './src/build/casePages';
 import { buildArticle, buildNewsHub, newsPath } from './src/build/newsPages';
 import {
   buildBoards,
@@ -193,6 +195,29 @@ for (const article of articles) {
   };
 }
 
+meta.work = {
+  title: 'Outdoor Advertising Case Studies — Bangladesh',
+  description:
+    'Outdoor advertising campaigns in Bangladesh, photographed where they ran: LED billboards in Dhaka, an LED truck in Dinajpur and a store opening in Noakhali.',
+  path: WORK_HUB,
+  namespace: 'work',
+  priority: 0.8,
+};
+
+for (const study of cases) {
+  meta[`work-${study.slug}`] = {
+    title: study.title,
+    description: study.metaDescription,
+    path: casePath(study.slug),
+    namespace: 'case',
+    breadcrumbs: [{ name: 'Our work', path: WORK_HUB }],
+    caseStudy: study.slug,
+    image: `work/${study.cover.src}`,
+    imageSize: [study.cover.width, study.cover.height],
+    priority: 0.75,
+  };
+}
+
 for (const group of cityGroups) {
   const sizes = group.boards.map((b) => sizeWords(b));
   meta[`billboards-${group.slug}`] = {
@@ -230,6 +255,8 @@ const shellPlugin = (): Plugin => ({
       if (page.question) html = html.replace('<!--@ANSWER-->', buildFaqArticle(page.question));
       if (page.faqHub) html = html.replace('<!--@ANSWERS-->', buildFaqHub());
       if (page.article) html = html.replace('<!--@ARTICLE-->', buildArticle(page.article));
+      if (page.caseStudy) html = html.replace('<!--@CASE-->', buildCase(page.caseStudy));
+      if (page.namespace === 'work') html = html.replace('<!--@WORK-->', buildWorkHub());
       if (page.namespace === 'news') html = html.replace('<!--@NEWS-->', buildNewsHub());
 
       return html

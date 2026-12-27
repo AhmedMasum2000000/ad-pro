@@ -49,13 +49,14 @@ const slugsFrom = (file) => {
 
 const faqSlugs = slugsFrom('src/data/faq.ts');
 const newsSlugs = slugsFrom('src/data/articles.ts');
+const caseSlugs = slugsFrom('src/data/cases.ts');
 
 mkdirSync(pagesDir, { recursive: true });
 
 // Clear the previous run first: a site renamed in the deck would otherwise
 // leave its old page behind, and a stale route is worse than a missing one.
 for (const file of readdirSync(pagesDir)) {
-  if (/^(led|billboards|faq|news)-.+\.html$/.test(file)) unlinkSync(join(pagesDir, file));
+  if (/^(led|billboards|faq|news|work)-.+\.html$/.test(file)) unlinkSync(join(pagesDir, file));
 }
 
 const skeleton = (namespace, placeholder) => `<!doctype html>
@@ -112,7 +113,13 @@ for (const slug of newsSlugs) {
   written += 1;
 }
 
+for (const slug of caseSlugs) {
+  writeFileSync(join(pagesDir, `work-${slug}.html`), skeleton('case', '<!--@CASE-->'));
+  written += 1;
+}
+
 console.log(
   `generate-listing-pages: ${written} routes (${boards.length} sites, ` +
-    `${citySlugs.length} cities, ${faqSlugs.length} answers, ${newsSlugs.length} articles)`,
+    `${citySlugs.length} cities, ${faqSlugs.length} answers, ${newsSlugs.length} articles, ` +
+    `${caseSlugs.length} case studies)`,
 );
