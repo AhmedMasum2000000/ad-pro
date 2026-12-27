@@ -76,6 +76,7 @@ export const nav: NavGroup[] = [
     tag: 'company',
     label: 'Company',
     links: [
+      { label: 'Our work', href: 'work.html' },
       { label: 'Clients', href: 'clients.html' },
       { label: 'About', href: 'about.html' },
     ],

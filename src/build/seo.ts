@@ -18,6 +18,7 @@ import {
 import { boardFaqs, boardSummary } from './boardCopy';
 import { faqArticles, faqBySlug } from '../data/faq';
 import { articleBySlug } from '../data/articles';
+import { caseBySlug } from '../data/cases';
 
 export interface PageMeta {
   title: string;
@@ -43,6 +44,11 @@ export interface PageMeta {
   faqHub?: boolean;
   /** Slug of the news article this page carries. */
   article?: string;
+  /** Slug of the case study this page carries. */
+  caseStudy?: string;
+  /** Social preview image, relative to the root. Defaults to og-image.jpg. */
+  image?: string;
+  imageSize?: [number, number];
 }
 
 /*
@@ -265,6 +271,27 @@ function articleNode(slug: string): Record<string, unknown> | null {
   };
 }
 
+function caseNode(slug: string): Record<string, unknown> | null {
+  const study = caseBySlug(slug);
+  if (!study) return null;
+
+  return {
+    '@type': 'Article',
+    '@id': `${abs(`work-${slug}.html`)}#article`,
+    headline: study.title,
+    description: study.standfirst,
+    image: abs(`work/${study.cover.src}`),
+    datePublished: study.published,
+    dateModified: study.published,
+    author: { '@id': ORG_ID },
+    publisher: { '@id': ORG_ID },
+    inLanguage: 'en',
+    articleSection: 'Case studies',
+    keywords: study.keywords.join(', '),
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `${abs(`work-${slug}.html`)}#webpage` },
+  };
+}
+
 function breadcrumbs(meta: PageMeta): Record<string, unknown> | null {
   if (!meta.breadcrumbs?.length) return null;
 
@@ -329,6 +356,11 @@ export function buildJsonLd(meta: PageMeta): string {
 
   if (meta.article) {
     const node = articleNode(meta.article);
+    if (node) graph.push(node);
+  }
+
+  if (meta.caseStudy) {
+    const node = caseNode(meta.caseStudy);
     if (node) graph.push(node);
   }
 

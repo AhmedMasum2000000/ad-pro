@@ -79,10 +79,10 @@ export function buildHead(meta: PageMeta): string {
 
     <link rel="icon" href="/favicon.png" type="image/png" sizes="256x256" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta property="og:image" content="${esc(abs('og-image.jpg'))}" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:image" content="${esc(abs('og-image.jpg'))}" />
+    <meta property="og:image" content="${esc(abs(meta.image ?? 'og-image.jpg'))}" />
+    <meta property="og:image:width" content="${meta.imageSize?.[0] ?? 1200}" />
+    <meta property="og:image:height" content="${meta.imageSize?.[1] ?? 630}" />
+    <meta name="twitter:image" content="${esc(abs(meta.image ?? 'og-image.jpg'))}" />
 
     <script type="application/ld+json">${buildJsonLd(meta)}</script>`.trim();
 }
@@ -419,6 +419,7 @@ export function buildFooter(): string {
     { label: 'Static Billboards', href: 'static-billboards.html' },
     { label: 'Digital Billboards', href: 'digital-billboards.html' },
     { label: 'Services', href: 'services.html' },
+    { label: 'Our work', href: 'work.html' },
     { label: 'Clients', href: 'clients.html' },
     { label: 'About', href: 'about.html' },
     { label: 'Contact', href: 'contact.html' },

@@ -1689,6 +1689,7 @@ details[open] .faq__marker::after { transform: rotate(0deg); }
 
 .article-figure__img {
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   border: 1px solid var(--line-color);
@@ -1957,6 +1958,27 @@ details[open] .faq__marker::after { transform: rotate(0deg); }
 
 .news-card__meta {
   margin-top: auto;
+}
+
+/* --- case studies ---------------------------------------------------------- */
+
+/* Campaign photographs keep their own shape: a cover crop would cut the
+   headline off a billboard, which is the thing being shown. */
+.work-figure__img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 80vh;
+  border: 1px solid var(--line-color);
+}
+
+.work-card__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin-bottom: 0.4rem;
 }
 
 /* --- scroll effects ---------------------------------------------------------
