@@ -34,6 +34,8 @@ done < <(find "$SEARCH" -maxdepth 6 -type f -name adpro-deploy.txt 2>/dev/null)
 O=$(stat -c %U "$D/index.html")
 [ "$O" != root ] && [ "$O" != UNKNOWN ] || stop "the site files belong to '$O'"
 
+runuser -u "$O" -- test -w "$D" || stop "user '$O' cannot write to the website folder"
+
 echo "3/4 Backing up the current site"
 B="${BACKUP_DIR:-/root}/adprobd-backup-$(date +%Y%m%d-%H%M%S).tgz"
 (umask 077; tar -czf "$B" -C "$D" .) || stop "backup failed"
@@ -41,12 +43,11 @@ echo "    $B"
 
 echo "4/4 Publishing"
 # Images, styles and scripts go first, so no page appears before its files.
-runuser -u "$O" -- bash -c '
-  set -e; cd "$1"
-  find . -type d -exec mkdir -p "$2/{}" \;
-  find . -type f ! -name "*.html" -exec cp --remove-destination {} "$2/{}" \;
-  find . -type f -name "*.html" -exec cp --remove-destination {} "$2/{}" \;
-' _ "$N" "$D" || { echo "FAILED while copying. To undo: tar -xzf $B -C $D"; exit 1; }
+undo() { echo; echo "FAILED while copying. To undo: tar -xzf $B -C $D"; exit 1; }
+put() { runuser -u "$O" -- tar --no-same-owner --no-same-permissions --no-overwrite-dir -xf - -C "$D"; }
+tar -C "$N" --exclude='*.html' -cf - . | put || undo
+(cd "$N" && tar -cf - ./*.html) | put || undo
+(cd "$N" && find . -type f -print0 | while IFS= read -r -d '' f; do cmp -s "$f" "$D/$f" || exit 1; done) || undo
 command -v restorecon >/dev/null && restorecon -R "$D" 2>/dev/null || true
 
 curl -fsSL --max-time 30 "$URL/" -o "$T/after.html" || true
