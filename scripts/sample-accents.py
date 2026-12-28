@@ -48,7 +48,7 @@ MIN_COLOURED = 0.06
 
 FALLBACK = "#6ba3e8"  # --brand-sky
 
-# What a sampled colour has to become to work as an accent on #0e1420: bright
+# What a sampled colour has to become to work as an accent on #07090e: bright
 # enough to read as emitted light, saturated enough not to look like a mistake,
 # and short of neon.
 SAT_RANGE = (0.55, 0.92)

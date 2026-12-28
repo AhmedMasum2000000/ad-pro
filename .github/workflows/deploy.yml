@@ -62,6 +62,9 @@ jobs:
           mv dist/pages/*.html dist/
           rmdir dist/pages
 
+      - name: Check no page or link would be lost
+        run: node scripts/check-seo.mjs dist
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
