@@ -48,7 +48,7 @@ just settings):
 
 | Variable name | Value | Default if unset |
 | --- | --- | --- |
-| `SITE_URL` | `https://yourdomain.com` — no trailing slash | `https://adpro.com.bd` |
+| `SITE_URL` | `https://yourdomain.com` — no trailing slash | `https://adprobd.com` |
 | `HOSTINGER_REMOTE_DIR` | usually `public_html` | `public_html` |
 
 `SITE_URL` matters more than it looks. It is what goes into every canonical

@@ -49,7 +49,7 @@ jobs:
       # The public origin, used for canonical, OG and sitemap URLs. Set the
       # SITE_URL repository variable to the real domain; the fallback keeps a
       # fresh clone building sensibly.
-      SITE_URL: ${{ vars.SITE_URL || 'https://adpro.com.bd' }}
+      SITE_URL: ${{ vars.SITE_URL || 'https://adprobd.com' }}
       REMOTE_DIR: ${{ vars.HOSTINGER_REMOTE_DIR || 'public_html' }}
 
     steps:

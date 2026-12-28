@@ -26,7 +26,7 @@ export const company = {
   descriptor: 'Outdoor Advertising Agency in Bangladesh',
   tagline: 'Out-of-home that the whole city stops for',
   founded: 2019,
-  email: 'info@adprobd.com',
+  email: 'mkt.adpro@gmail.com',
   phone: '+880 1958-503753',
   phoneHref: '+8801958503753',
   corporateAddress:
@@ -35,7 +35,7 @@ export const company = {
     '37/2 Purana Paltan (9th floor), Fayanaz Apartment, Paltan, Dhaka 1000',
   mapUrl: 'https://www.openstreetmap.org/search?query=Niketon%20Gulshan%201%20Dhaka',
   /** Set this the moment a domain is live — it feeds canonical, OG and sitemap. */
-  siteUrl: 'https://adpro.com.bd',
+  siteUrl: 'https://adprobd.com',
   country: 'Bangladesh',
   city: 'Dhaka',
 } as const;
@@ -89,19 +89,13 @@ export const nav: NavGroup[] = [
 ];
 
 export const socials: NavLink[] = [
-  { label: 'Facebook', href: 'https://facebook.com' },
-  { label: 'LinkedIn', href: 'https://linkedin.com' },
-  { label: 'Instagram', href: 'https://instagram.com' },
-  { label: 'YouTube', href: 'https://youtube.com' },
+  // Add real AD PRO profile URLs here. The row is hidden while this is empty.
 ];
 
 /** Sister platforms the group operates. */
 export const platforms: NavLink[] = [
   { label: 'OOH BD', href: 'https://oohbd.com' },
-  { label: 'LED Ad Pro', href: 'https://adpro.com.bd' },
-  { label: 'Event360Pro', href: 'https://adpro.com.bd' },
-  { label: 'Transit Ad Pro', href: 'https://adpro.com.bd' },
-  { label: 'Brand Activation BD', href: 'https://adpro.com.bd' },
+  // Add other platforms once their own sites open.
 ];
 
 export interface Slide {

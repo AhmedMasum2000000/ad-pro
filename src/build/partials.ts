@@ -469,14 +469,18 @@ export function buildFooter(): string {
             <a class="text-link" href="tel:${esc(company.phoneHref)}">${esc(company.phone)}</a><br />
             <a class="text-link" href="mailto:${esc(company.email)}">${esc(company.email)}</a>
           </p>
-          <div class="social-links">${social}</div>
+          ${social ? `<div class="social-links">${social}</div>` : ''}
         </div>
       </div>
 
-      <div class="footer-platforms">
+      ${
+        sister
+          ? `<div class="footer-platforms">
         <span class="sub-text">Group platforms</span>
         <div class="social-links">${sister}</div>
-      </div>
+      </div>`
+          : ''
+      }
 
       <div class="footer-meta">
         <span>© ${new Date().getFullYear()} ${esc(company.name)}. All rights reserved.</span>
