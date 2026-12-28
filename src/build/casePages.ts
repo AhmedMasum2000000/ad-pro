@@ -10,7 +10,7 @@
 import { company } from '../data/site';
 import { caseBySlug, cases, type CaseBlock, type CasePhoto, type CaseStudy } from '../data/cases';
 import { faqBySlug } from '../data/faq';
-import { buildCta, esc, faqPath, renderBlock, rich } from './faqPages';
+import { articleHead, buildCta, esc, faqPath, renderBlock, rich } from './faqPages';
 
 export const WORK_HUB = 'work.html';
 export const casePath = (slug: string): string => `work-${slug}.html`;
@@ -58,11 +58,11 @@ function answersRail(c: CaseStudy): string {
 
   return `
         <section class="gl-section gl-padding_lr">
-          <div class="intro-text" data-reveal>
-            <span class="sub-text">Go deeper</span>
-            <h2 class="mtitle">Planning something similar?</h2>
-          </div>
-          <ul class="related-q" data-reveal>${items}</ul>
+          <header class="section-head" data-reveal>
+            <span class="eyebrow">Go deeper</span>
+            <h2 data-split="words">Planning something similar?</h2>
+          </header>
+          <ul class="related-q ruled" data-reveal>${items}</ul>
         </section>`;
 }
 
@@ -73,23 +73,16 @@ export function buildCase(slug: string): string {
   const facts = [c.place, c.when, c.formats.join(', ')].filter((f): f is string => Boolean(f));
 
   return `
-        <nav class="breadcrumb gl-padding_lr" aria-label="Breadcrumb" data-reveal>
-          <a class="text-link" href="${WORK_HUB}">Our work</a>
-          <span aria-hidden="true">/</span>
-          <span>${esc(c.shortTitle)}</span>
-        </nav>
-
-        <section class="intro-text-wrapper gl-padding_lr">
-          <header class="intro-text" data-reveal>
-            <span class="sub-text">${esc(c.client)}</span>
-            <div class="ascii-rule" data-ascii-rule aria-hidden="true"></div>
-            <h1 class="listing-title" data-scramble>${esc(c.title)}</h1>
-            <p class="answer-lede">${esc(c.standfirst)}</p>
-            <p class="dateline">${facts
-              .map((f) => `<span>${esc(f)}</span>`)
-              .join('<span aria-hidden="true">·</span>')}</p>
-          </header>
-        </section>
+        ${articleHead({
+          readout: `OUR WORK · ${c.place.toUpperCase()}`,
+          crumbs: [{ label: 'Our work', href: WORK_HUB }, { label: c.shortTitle }],
+          eyebrow: c.client,
+          title: esc(c.title),
+          lede: esc(c.standfirst),
+          after: `<p class="dateline">${facts
+            .map((f) => `<span>${esc(f)}</span>`)
+            .join('<span aria-hidden="true">·</span>')}</p>`,
+        })}
 
         <section class="gl-section gl-padding_lr">
           <article class="article" data-reveal>
@@ -101,10 +94,10 @@ export function buildCase(slug: string): string {
         ${answersRail(c)}
 
         <section class="gl-section gl-padding_lr">
-          <div class="intro-text" data-reveal>
-            <span class="sub-text">Our work</span>
-            <h2 class="mtitle">More campaigns</h2>
-          </div>
+          <header class="section-head" data-reveal>
+            <span class="eyebrow">Our work</span>
+            <h2 data-split="words">More campaigns</h2>
+          </header>
           <ul class="news-grid" data-reveal>${cases
             .filter((other) => other.slug !== c.slug)
             .map(card)
@@ -119,16 +112,12 @@ export function buildCase(slug: string): string {
 
 export function buildWorkHub(): string {
   return `
-        <section class="intro-text-wrapper gl-padding_lr">
-          <header class="intro-text" data-reveal>
-            <span class="sub-text">Our work</span>
-            <div class="ascii-rule" data-ascii-rule aria-hidden="true"></div>
-            <h1 data-scramble>Campaigns on the street</h1>
-            <p class="h1-em">
-              Billboards, LED trucks and opening days, photographed where they ran.
-            </p>
-          </header>
-        </section>
+        ${articleHead({
+          readout: `OUR WORK · ${String(cases.length).padStart(2, '0')} CAMPAIGNS`,
+          eyebrow: 'Our work',
+          title: 'Campaigns on the street',
+          lede: 'Billboards, LED trucks and opening days, photographed where they ran.',
+        })}
 
         <section class="gl-section gl-padding_lr">
           <ul class="news-grid" data-reveal>${cases.map(card).join('')}</ul>

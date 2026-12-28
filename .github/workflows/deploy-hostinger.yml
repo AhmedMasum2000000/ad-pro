@@ -108,6 +108,11 @@ jobs:
 
           echo "Build looks sound: $pages pages, $photos photographs."
 
+      # Every URL, title, description and H1 that search engines already hold,
+      # and every internal link, is checked before anything is uploaded.
+      - name: Check no page or link would be lost
+        run: node scripts/check-seo.mjs dist
+
       - name: Install lftp
         run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
 

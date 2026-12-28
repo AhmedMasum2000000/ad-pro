@@ -1,0 +1,1957 @@
+{
+ "about.html": {
+  "title": "About AD PRO — Outdoor Advertising Agency in Dhaka",
+  "description": "AD PRO Communications Limited is an outdoor advertising agency in Dhaka that owns and runs its own LED billboard network, print shop and mounting crews.",
+  "canonical": "https://adprobd.com/about.html",
+  "h1": "The network, and who runs it",
+  "schema": [
+   "Country",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-bogura.html": {
+  "title": "LED Billboards in Bogura | AD PRO",
+  "description": "1 digital LED billboard site in Bogura, from 16ft × 9ft to 16ft × 9ft. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-bogura.html",
+  "h1": "LED billboards in Bogura",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-chattogram.html": {
+  "title": "LED Billboards in Chattogram | AD PRO",
+  "description": "2 digital LED billboard sites in Chattogram, from 12ft × 8ft to 25ft × 15ft. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-chattogram.html",
+  "h1": "LED billboards in Chattogram",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-coxs-bazar.html": {
+  "title": "LED Billboards in Cox's Bazar | AD PRO",
+  "description": "3 digital LED billboard sites in Cox's Bazar, from 20ft × 13ft to 17ft × 11ft. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-coxs-bazar.html",
+  "h1": "LED billboards in Cox's Bazar",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-cumilla.html": {
+  "title": "LED Billboards in Cumilla | AD PRO",
+  "description": "1 digital LED billboard site in Cumilla, from 8ft × 14ft to 8ft × 14ft. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-cumilla.html",
+  "h1": "LED billboards in Cumilla",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-dhaka.html": {
+  "title": "LED Billboards in Dhaka | AD PRO",
+  "description": "38 digital LED billboard sites in Dhaka, from 15ft × 10ft to 30ft × 20ft. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-dhaka.html",
+  "h1": "LED billboards in Dhaka",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-feni.html": {
+  "title": "LED Billboards in Feni | AD PRO",
+  "description": "1 digital LED billboard site in Feni, from 20inch × 40inch to 20inch × 40inch. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-feni.html",
+  "h1": "LED billboards in Feni",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-narayanganj.html": {
+  "title": "LED Billboards in Narayanganj | AD PRO",
+  "description": "1 digital LED billboard site in Narayanganj, from 16ft × 10ft to 16ft × 10ft. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-narayanganj.html",
+  "h1": "LED billboards in Narayanganj",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-rajshahi.html": {
+  "title": "LED Billboards in Rajshahi | AD PRO",
+  "description": "2 digital LED billboard sites in Rajshahi, from 8ft × 6ft to 16ft × 10ft. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-rajshahi.html",
+  "h1": "LED billboards in Rajshahi",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-rangpur.html": {
+  "title": "LED Billboards in Rangpur | AD PRO",
+  "description": "1 digital LED billboard site in Rangpur, from 17ft × 11ft to 17ft × 11ft. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-rangpur.html",
+  "h1": "LED billboards in Rangpur",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards-sylhet.html": {
+  "title": "LED Billboards in Sylhet | AD PRO",
+  "description": "8 digital LED billboard sites in Sylhet, from 15ft × 10ft to 15ft × 10ft. Photographs, sizes and on-air hours for each — call for price.",
+  "canonical": "https://adprobd.com/billboards-sylhet.html",
+  "h1": "LED billboards in Sylhet",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ItemList",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "billboards.html": {
+  "title": "Billboards in Bangladesh — All 58 LED Sites | AD PRO",
+  "description": "Every billboard site we operate in Bangladesh: 58 LED screens across Dhaka, Sylhet, Chattogram and seven more cities, with sizes, facings and photographs.",
+  "canonical": "https://adprobd.com/billboards.html",
+  "h1": "Billboards",
+  "schema": [
+   "Country",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "clients.html": {
+  "title": "Our Clients — 400+ Brands Advertised in Bangladesh | AD PRO",
+  "description": "The brands that have run out-of-home with us in Bangladesh — telecom, banking, FMCG, automotive, airlines and more, across 2,000+ delivered campaigns.",
+  "canonical": "https://adprobd.com/clients.html",
+  "h1": "Brands who have advertised with us",
+  "schema": [
+   "Country",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "contact.html": {
+  "title": "Book a Billboard in Bangladesh — Call for Price | AD PRO",
+  "description": "Book a billboard in Bangladesh: send the city and the dates and get a written plan with sites, sizes and an all-in cost inside one working day.",
+  "canonical": "https://adprobd.com/contact.html",
+  "h1": "Grow your brand like a pro",
+  "schema": [
+   "Answer",
+   "Country",
+   "FAQPage",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "PostalAddress",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "digital-billboards.html": {
+  "title": "Digital LED Billboards in Bangladesh — 58 Sites | AD PRO",
+  "description": "Digital LED billboards across Bangladesh: 58 sites, sold by the minute per day, same-day creative changes and a played-spot log at close. Call for price.",
+  "canonical": "https://adprobd.com/digital-billboards.html",
+  "h1": "Digital Billboards",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "PostalAddress",
+   "Service",
+   "WebPage"
+  ]
+ },
+ "faq-best-billboard-locations-in-dhaka.html": {
+  "title": "What are the best billboard locations in Dhaka? | AD PRO",
+  "description": "The best billboard locations in Dhaka, ranked by what actually matters — dwell time, approach angle and catchment. Gulshan, Mohakhali, Karwan Bazar and more.",
+  "canonical": "https://adprobd.com/faq-best-billboard-locations-in-dhaka.html",
+  "h1": "What are the best billboard locations in Dhaka?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-best-time-of-day-for-billboard-advertising.html": {
+  "title": "What is the best time of day to run a billboard advert? | AD PRO",
+  "description": "The best time of day for billboard advertising in Bangladesh: commute peaks, day-part targeting, and how to run two messages from one booking.",
+  "canonical": "https://adprobd.com/faq-best-time-of-day-for-billboard-advertising.html",
+  "h1": "What is the best time of day to run a billboard advert?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-billboard-advertising-cost-bangladesh.html": {
+  "title": "How much does billboard advertising cost in Bangladesh? | AD PRO",
+  "description": "Billboard advertising cost in Bangladesh, explained honestly: what actually moves the price, what is included, and how to get a real number the same week.",
+  "canonical": "https://adprobd.com/faq-billboard-advertising-cost-bangladesh.html",
+  "h1": "How much does billboard advertising cost in Bangladesh?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-billboard-advertising-in-chattogram.html": {
+  "title": "What billboard advertising is available in Chattogram and beyond? | AD PRO",
+  "description": "Billboard advertising in Chattogram, Cox’s Bazar, Rajshahi, Rangpur, Bogura, Cumilla, Narayanganj and Feni — regional LED sites and how to plan them.",
+  "canonical": "https://adprobd.com/faq-billboard-advertising-in-chattogram.html",
+  "h1": "What billboard advertising is available in Chattogram and beyond?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-billboard-advertising-in-sylhet.html": {
+  "title": "What billboard advertising is available in Sylhet? | AD PRO",
+  "description": "Billboard advertising in Sylhet: eight LED sites across Bondor Bazar, Surma Point, Rikabi Bazar and more, with sizes, hours and photographs of each.",
+  "canonical": "https://adprobd.com/faq-billboard-advertising-in-sylhet.html",
+  "h1": "What billboard advertising is available in Sylhet?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-billboard-advertising-vs-online-ads.html": {
+  "title": "Is billboard advertising better than Facebook and Google ads? | AD PRO",
+  "description": "Billboard advertising vs Facebook and Google ads in Bangladesh: what each one is genuinely good at, and why measuring OOH like a click campaign fails.",
+  "canonical": "https://adprobd.com/faq-billboard-advertising-vs-online-ads.html",
+  "h1": "Is billboard advertising better than Facebook and Google ads?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-billboard-artwork-size-and-format.html": {
+  "title": "What size and format should billboard artwork be? | AD PRO",
+  "description": "Billboard artwork size and format for Bangladesh LED screens: MP4 at 1920x1080 or portrait, file specs, safe areas and the mistakes that cost a day.",
+  "canonical": "https://adprobd.com/faq-billboard-artwork-size-and-format.html",
+  "h1": "What size and format should billboard artwork be?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-billboard-permission-and-licence-bangladesh.html": {
+  "title": "Do you need permission or a licence for a billboard in Bangladesh? | AD PRO",
+  "description": "Billboard permission and licensing in Bangladesh: who clears what, why booking an existing site avoids the paperwork, and what to ask an operator.",
+  "canonical": "https://adprobd.com/faq-billboard-permission-and-licence-bangladesh.html",
+  "h1": "Do you need permission or a licence for a billboard in Bangladesh?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-can-small-businesses-use-billboards.html": {
+  "title": "Can a small business afford billboard advertising in Bangladesh? | AD PRO",
+  "description": "Can a small business afford a billboard in Bangladesh? Yes — here is how to buy one screen properly instead of four badly, and what to expect from it.",
+  "canonical": "https://adprobd.com/faq-can-small-businesses-use-billboards.html",
+  "h1": "Can a small business afford billboard advertising in Bangladesh?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-digital-vs-static-billboards.html": {
+  "title": "Digital or static billboards — which is better in Bangladesh? | AD PRO",
+  "description": "Digital vs static billboards in Bangladesh: what each format is actually good at, what they cost you in flexibility, and how to choose between them.",
+  "canonical": "https://adprobd.com/faq-digital-vs-static-billboards.html",
+  "h1": "Digital or static billboards — which is better in Bangladesh?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-how-led-billboards-work.html": {
+  "title": "How do LED billboards work? | AD PRO",
+  "description": "How LED billboards work, in plain English: pixel pitch, viewing distance, loops and why a P10 screen looks perfect from a flyover and awful up close.",
+  "canonical": "https://adprobd.com/faq-how-led-billboards-work.html",
+  "h1": "How do LED billboards work?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-how-many-minutes-per-day-billboard.html": {
+  "title": "How many minutes a day should I book on a digital billboard? | AD PRO",
+  "description": "How many minutes a day to book on a digital billboard in Bangladesh, and why more days almost always beats more minutes on the same budget.",
+  "canonical": "https://adprobd.com/faq-how-many-minutes-per-day-billboard.html",
+  "h1": "How many minutes a day should I book on a digital billboard?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-how-quickly-can-a-billboard-go-live.html": {
+  "title": "How quickly can a billboard campaign go live in Bangladesh? | AD PRO",
+  "description": "How fast can a billboard go live in Bangladesh? Digital in 24-48 hours from approved artwork, static in five to seven working days. What the timeline covers.",
+  "canonical": "https://adprobd.com/faq-how-quickly-can-a-billboard-go-live.html",
+  "h1": "How quickly can a billboard campaign go live in Bangladesh?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-how-to-book-a-billboard-in-bangladesh.html": {
+  "title": "How do you book a billboard in Bangladesh? | AD PRO",
+  "description": "How to book a billboard in Bangladesh, step by step: what to send, what to expect back, what to check in the quote and how fast you can be on air.",
+  "canonical": "https://adprobd.com/faq-how-to-book-a-billboard-in-bangladesh.html",
+  "h1": "How do you book a billboard in Bangladesh?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-how-to-design-a-billboard-that-works.html": {
+  "title": "How do you design a billboard that actually works? | AD PRO",
+  "description": "How to design a billboard that works: the seven-word rule, contrast, letter height and the six things to cut. Practical rules for Bangladeshi roadsides.",
+  "canonical": "https://adprobd.com/faq-how-to-design-a-billboard-that-works.html",
+  "h1": "How do you design a billboard that actually works?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-how-to-measure-billboard-results.html": {
+  "title": "How do you measure whether a billboard campaign worked? | AD PRO",
+  "description": "How to measure billboard advertising results in Bangladesh: proof-of-play logs, site photography, and the brand signals that actually move during a run.",
+  "canonical": "https://adprobd.com/faq-how-to-measure-billboard-results.html",
+  "h1": "How do you measure whether a billboard campaign worked?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-led-billboard-brightness-and-weather.html": {
+  "title": "How do LED billboards handle sunlight, rain and the monsoon? | AD PRO",
+  "description": "Do LED billboards work in sunlight and monsoon rain in Bangladesh? How brightness control, sealing and weather rating keep screens readable year round.",
+  "canonical": "https://adprobd.com/faq-led-billboard-brightness-and-weather.html",
+  "h1": "How do LED billboards handle sunlight, rain and the monsoon?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-minimum-budget-billboard-campaign.html": {
+  "title": "What is the minimum budget for a billboard campaign in Bangladesh? | AD PRO",
+  "description": "The minimum billboard budget in Bangladesh is smaller than most assume. How short runs, smaller panels and 30-minute minimums make out-of-home reachable.",
+  "canonical": "https://adprobd.com/faq-minimum-budget-billboard-campaign.html",
+  "h1": "What is the minimum budget for a billboard campaign in Bangladesh?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-transit-and-airport-advertising-bangladesh.html": {
+  "title": "What transit and airport advertising is available in Bangladesh? | AD PRO",
+  "description": "Transit and airport advertising in Bangladesh: fleet branding, LED vans, railway station and terminal screens, and when mobile OOH beats a fixed site.",
+  "canonical": "https://adprobd.com/faq-transit-and-airport-advertising-bangladesh.html",
+  "h1": "What transit and airport advertising is available in Bangladesh?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq-what-is-ooh-advertising.html": {
+  "title": "What is OOH advertising? | AD PRO",
+  "description": "What is OOH advertising? A plain-English guide to out-of-home media in Bangladesh — the formats, what each is good at, and where digital fits in.",
+  "canonical": "https://adprobd.com/faq-what-is-ooh-advertising.html",
+  "h1": "What is OOH advertising?",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "QAPage",
+   "Question",
+   "Thing",
+   "WebPage"
+  ]
+ },
+ "faq.html": {
+  "title": "Billboard Advertising in Bangladesh — Questions Answered | AD PRO",
+  "description": "What billboard advertising costs in Bangladesh, how LED sites are priced, which format does which job and how to book one. 20 questions answered by the operator.",
+  "canonical": "https://adprobd.com/faq.html",
+  "h1": "Billboard advertising in Bangladesh, explained",
+  "schema": [
+   "Answer",
+   "Country",
+   "FAQPage",
+   "Organization",
+   "PostalAddress",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "index.html": {
+  "title": "Billboard Advertising in Bangladesh — AD PRO",
+  "description": "Billboard advertising in Bangladesh from the operator: 58 digital LED sites in ten cities, each with photographs, sizes and on-air hours. Call for price.",
+  "canonical": "https://adprobd.com/",
+  "h1": "Be seen where the country actually is",
+  "schema": [
+   "Country",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "led-bogura-police-plaza-bogura.html": {
+  "title": "Police Plaza, Bogura LED Billboard, Bogura | AD PRO",
+  "description": "Police Plaza, Bogura: 16ft × 9ft LED billboard in Bogura, facing Circuit House, on air 9.00am-10.00pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-bogura-police-plaza-bogura.html",
+  "h1": "Police Plaza, Bogura",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-chattogram-agrabad-circle-chittagong.html": {
+  "title": "Agrabad Circle, Chittagong LED Billboard, Chattogram | AD PRO",
+  "description": "Agrabad Circle, Chittagong: 12ft × 8ft LED billboard in Chattogram, facing Triangle, on air 8am-11pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-chattogram-agrabad-circle-chittagong.html",
+  "h1": "Agrabad Circle, Chittagong",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-chattogram-golpahar-moor.html": {
+  "title": "Golpahar Moor LED Billboard, Chattogram | AD PRO",
+  "description": "Golpahar Moor: 25ft × 15ft LED billboard in Chattogram, facing Probortok Circle, Ctg Medical, on air 2:00pm-3:00pm. Call for price.",
+  "canonical": "https://adprobd.com/led-chattogram-golpahar-moor.html",
+  "h1": "Golpahar Moor",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-coxs-bazar-dolphin-moor-coxs-bazar.html": {
+  "title": "Dolphin Moor, Cox’s Bazar LED Billboard, Cox's Bazar | AD PRO",
+  "description": "Dolphin Moor, Cox’s Bazar: 20ft × 13ft LED billboard in Cox's Bazar, facing Circle, on air 6am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-coxs-bazar-dolphin-moor-coxs-bazar.html",
+  "h1": "Dolphin Moor, Cox’s Bazar",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-coxs-bazar-sughondha-circle-coxs-bazar.html": {
+  "title": "Sughondha Circle, Cox’s Bazar LED Billboard, Cox's Bazar | AD PRO",
+  "description": "Sughondha Circle, Cox’s Bazar: 17ft × 11ft LED billboard in Cox's Bazar, facing Main Road & Hotel -Motel, on air 10am-10pm. Call for price.",
+  "canonical": "https://adprobd.com/led-coxs-bazar-sughondha-circle-coxs-bazar.html",
+  "h1": "Sughondha Circle, Cox’s Bazar",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-coxs-bazar-sughondha-point-coxs-bazar.html": {
+  "title": "Sughondha Point, Cox’s Bazar LED Billboard, Cox's Bazar | AD PRO",
+  "description": "Sughondha Point, Cox’s Bazar: 17ft × 11ft LED billboard in Cox's Bazar, facing Shugondha Beach Road, on air 10am-10pm. Call for price.",
+  "canonical": "https://adprobd.com/led-coxs-bazar-sughondha-point-coxs-bazar.html",
+  "h1": "Sughondha Point, Cox’s Bazar",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-cumilla-kandirpar-cumilla.html": {
+  "title": "Kandirpar, Cumilla LED Billboard, Cumilla | AD PRO",
+  "description": "Kandirpar, Cumilla: 8ft × 14ft LED billboard in Cumilla, facing Kandirpar, on air 5pm-9pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-cumilla-kandirpar-cumilla.html",
+  "h1": "Kandirpar, Cumilla",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-airport-entrance-banani-facing.html": {
+  "title": "Airport Entrance (Banani Facing) LED Billboard, Dhaka | AD PRO",
+  "description": "Airport Entrance (Banani Facing): 25ft × 12.5ft LED billboard in Dhaka, facing Banani, on air 9am-9pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-airport-entrance-banani-facing.html",
+  "h1": "Airport Entrance (Banani Facing)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-airport-railway-station-entry-gate.html": {
+  "title": "Airport Railway Station (Entry Gate) LED Billboard, Dhaka | AD PRO",
+  "description": "Airport Railway Station (Entry Gate): 15ft × 8ft LED billboard in Dhaka, facing Station, on air 7am-7pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-airport-railway-station-entry-gate.html",
+  "h1": "Airport Railway Station (Entry Gate)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-akij-house-gmg-circle-gulshan-tejgaon-road-dhaka.html": {
+  "title": "Akij House, GMG Circle, Gulshan-Tejgaon Road, Dhaka LED Billboard, Dhaka | AD PRO",
+  "description": "Akij House, GMG Circle, Gulshan-Tejgaon Road, Dhaka: 11ft × 7ft LED billboard in Dhaka, facing Hatirjheel & GMG Mor, on air 8am-7pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-akij-house-gmg-circle-gulshan-tejgaon-road-dhaka.html",
+  "h1": "Akij House, GMG Circle, Gulshan-Tejgaon Road, Dhaka",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-banani-chairmanbari-u-loop.html": {
+  "title": "Banani Chairmanbari U-Loop LED Billboard, Dhaka | AD PRO",
+  "description": "Banani Chairmanbari U-Loop: 17ft × 12ft LED billboard in Dhaka, facing Banani & Airport, on air 8am-7pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-banani-chairmanbari-u-loop.html",
+  "h1": "Banani Chairmanbari U-Loop",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-bashundhara-city-indoor.html": {
+  "title": "Bashundhara City Indoor LED Billboard, Dhaka | AD PRO",
+  "description": "Bashundhara City Indoor: 19ft × 16ft LED billboard in Dhaka, facing Basundhara Gate 1, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-bashundhara-city-indoor.html",
+  "h1": "Bashundhara City Indoor",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-bijoy-saroni-mor.html": {
+  "title": "Bijoy Saroni Mor LED Billboard, Dhaka | AD PRO",
+  "description": "Bijoy Saroni Mor: 22ft × 11.5ft LED billboard in Dhaka, facing Circle, on air 9am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-bijoy-saroni-mor.html",
+  "h1": "Bijoy Saroni Mor",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-dahnmondi-02-no-road-zigatola.html": {
+  "title": "Dhanmondi 02 No. Road (Zigatola) LED Billboard, Dhaka | AD PRO",
+  "description": "Dhanmondi 02 No. Road (Zigatola): 20ft × 10ft LED billboard in Dhaka, facing Shimanto Square, on air 8am-7pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-dahnmondi-02-no-road-zigatola.html",
+  "h1": "Dhanmondi 02 No. Road (Zigatola)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-dhanmondi-2.html": {
+  "title": "Dhanmondi-2 LED Billboard, Dhaka | AD PRO",
+  "description": "Dhanmondi-2: 18ft × 11ft LED billboard in Dhaka, facing New Market, on air 9am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-dhanmondi-2.html",
+  "h1": "Dhanmondi-2",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-dhanmondi-27-mid-island-opposite-of-rapa-plaza.html": {
+  "title": "Dhanmondi – 27, Mid Island Opposite of Rapa Plaza LED Billboard, Dhaka | AD PRO",
+  "description": "Dhanmondi – 27, Mid Island Opposite of Rapa Plaza: 10ft × 13ft LED billboard in Dhaka, facing Asad Gate, on air 8am-11pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-dhanmondi-27-mid-island-opposite-of-rapa-plaza.html",
+  "h1": "Dhanmondi – 27, Mid Island Opposite of Rapa Plaza",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-dhanmondi-27-opposite-of-rapa-plaza.html": {
+  "title": "Dhanmondi – 27, Opposite of Rapa Plaza LED Billboard, Dhaka | AD PRO",
+  "description": "Dhanmondi – 27, Opposite of Rapa Plaza: 23ft × 12.5ft LED billboard in Dhaka, facing Rapa plaza, on air 8am-11pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-dhanmondi-27-opposite-of-rapa-plaza.html",
+  "h1": "Dhanmondi – 27, Opposite of Rapa Plaza",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-green-road-crossing-u-turn.html": {
+  "title": "Green Road Crossing, U-turn LED Billboard, Dhaka | AD PRO",
+  "description": "Green Road Crossing, U-turn: 22ft × 12.5ft LED billboard in Dhaka, facing New Market, on air 9am-11pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-green-road-crossing-u-turn.html",
+  "h1": "Green Road Crossing, U-turn",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-gulshan-circle-1-mid-island-2.html": {
+  "title": "Gulshan Circle-1 Mid Island — Police Plaza facing LED Billboard, Dhaka | AD PRO",
+  "description": "Gulshan Circle-1 Mid Island — Police Plaza facing: 20ft × 10ft LED billboard in Dhaka, facing Police Plaza, on air 9am-11pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-gulshan-circle-1-mid-island-2.html",
+  "h1": "Gulshan Circle-1 Mid Island — Police Plaza facing",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-gulshan-circle-1-mid-island.html": {
+  "title": "Gulshan Circle-1 Mid Island — Gulshan 2 & Mohakhali facing LED Billboard, Dhaka | AD PRO",
+  "description": "Gulshan Circle-1 Mid Island — Gulshan 2 & Mohakhali facing: 20ft × 10ft LED billboard in Dhaka, facing Gulshan 2 & Mohakhali, on air 9am-8pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-gulshan-circle-1-mid-island.html",
+  "h1": "Gulshan Circle-1 Mid Island — Gulshan 2 & Mohakhali facing",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-gulshan-circle-1-upper.html": {
+  "title": "Gulshan Circle-1, Upper LED Billboard, Dhaka | AD PRO",
+  "description": "Gulshan Circle-1, Upper: 30ft × 20ft LED billboard in Dhaka, facing Police Plaza & Mohakhali, on air 9am-11pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-gulshan-circle-1-upper.html",
+  "h1": "Gulshan Circle-1, Upper",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-gulshan-circle-2-east-side-amanullah-trade-center.html": {
+  "title": "Gulshan Circle-2 (East Side) (Amanullah Trade Center) LED Billboard, Dhaka | AD PRO",
+  "description": "Gulshan Circle-2 (East Side) (Amanullah Trade Center): 32ft × 14ft LED billboard in Dhaka, facing Banani, on air 10am-11pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-gulshan-circle-2-east-side-amanullah-trade-center.html",
+  "h1": "Gulshan Circle-2 (East Side) (Amanullah Trade Center)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-gulshan-circle-2-east-side-rob-super-market.html": {
+  "title": "Gulshan Circle-2 (East Side) Rob Super Market LED Billboard, Dhaka | AD PRO",
+  "description": "Gulshan Circle-2 (East Side) Rob Super Market: 40ft × 20ft LED billboard in Dhaka, facing Gulshan -1 & Banani, on air 9am-11pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-gulshan-circle-2-east-side-rob-super-market.html",
+  "h1": "Gulshan Circle-2 (East Side) Rob Super Market",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-gulshan-circle-2-north-side-lower-screen.html": {
+  "title": "Gulshan Circle-2 (North side) Lower Screen LED Billboard, Dhaka | AD PRO",
+  "description": "Gulshan Circle-2 (North side) Lower Screen: 28ft × 15ft LED billboard in Dhaka, facing Gulshan -1, on air 8am-11pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-gulshan-circle-2-north-side-lower-screen.html",
+  "h1": "Gulshan Circle-2 (North side) Lower Screen",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-gulshan-circle-2-west-side-barun-bhaban.html": {
+  "title": "Gulshan Circle-2 (West Side) Barun Bhaban LED Billboard, Dhaka | AD PRO",
+  "description": "Gulshan Circle-2 (West Side) Barun Bhaban: 30ft × 15ft LED billboard in Dhaka, facing Baridhara & Notun Bazar, on air 9am-11pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-gulshan-circle-2-west-side-barun-bhaban.html",
+  "h1": "Gulshan Circle-2 (West Side) Barun Bhaban",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-hotel-radisson-blu.html": {
+  "title": "Hotel Radisson Blu LED Billboard, Dhaka | AD PRO",
+  "description": "Hotel Radisson Blu: 22ft × 12ft LED billboard in Dhaka, facing Banani & Radisson Blu, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-hotel-radisson-blu.html",
+  "h1": "Hotel Radisson Blu",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-kamlapur-railway-station-entry-gate.html": {
+  "title": "Kamlapur Railway Station (Entry Gate) LED Billboard, Dhaka | AD PRO",
+  "description": "Kamlapur Railway Station (Entry Gate): 18ft × 12ft LED billboard in Dhaka, facing Station, on air 7am-7pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-kamlapur-railway-station-entry-gate.html",
+  "h1": "Kamlapur Railway Station (Entry Gate)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-karwan-bazar.html": {
+  "title": "Karwan Bazar LED Billboard, Dhaka | AD PRO",
+  "description": "Karwan Bazar: 22ft × 12.5ft LED billboard in Dhaka, facing Farmgate, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-karwan-bazar.html",
+  "h1": "Karwan Bazar",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-khamar-bari-moor.html": {
+  "title": "Khamar Bari Moor LED Billboard, Dhaka | AD PRO",
+  "description": "Khamar Bari Moor: 13ft × 8ft LED billboard in Dhaka, facing Circle/Farmgate, on air 9am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-khamar-bari-moor.html",
+  "h1": "Khamar Bari Moor",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-manik-mia-avenue-aarong-signal.html": {
+  "title": "Manik Mia Avenue Aarong Signal LED Billboard, Dhaka | AD PRO",
+  "description": "Manik Mia Avenue Aarong Signal: 40ft × 20ft LED billboard in Dhaka, facing Khamar Bari, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-manik-mia-avenue-aarong-signal.html",
+  "h1": "Manik Mia Avenue Aarong Signal",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-mirpur-10-circle-4-screens.html": {
+  "title": "Mirpur-10 Circle (4 Screens) LED Billboard, Dhaka | AD PRO",
+  "description": "Mirpur-10 Circle (4 Screens): 8ft × 6ft LED billboard in Dhaka, facing Mirpur-1,12,14 & Rokeya, on air 9am-11pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-mirpur-10-circle-4-screens.html",
+  "h1": "Mirpur-10 Circle (4 Screens)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-mohakhali-rail-crossing.html": {
+  "title": "Mohakhali Rail Crossing LED Billboard, Dhaka | AD PRO",
+  "description": "Mohakhali Rail Crossing: 13ft × 8ft LED billboard in Dhaka, facing Jahangir Gate & SKS Tower, on air 09am-10pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-mohakhali-rail-crossing.html",
+  "h1": "Mohakhali Rail Crossing",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-police-plaza-entry-gate-north-side.html": {
+  "title": "Police Plaza Entry Gate (North side) LED Billboard, Dhaka | AD PRO",
+  "description": "Police Plaza Entry Gate (North side): 6.5ft × 9.5ft LED billboard in Dhaka, facing North side entry Gate, on air 9am-7pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-police-plaza-entry-gate-north-side.html",
+  "h1": "Police Plaza Entry Gate (North side)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-police-plaza-entry-gate-south-side.html": {
+  "title": "Police Plaza Entry Gate (South side) LED Billboard, Dhaka | AD PRO",
+  "description": "Police Plaza Entry Gate (South side): 6.5inch × 9.5inch LED billboard in Dhaka, facing South side Entry Gate, on air 12:00pm-4:00pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-police-plaza-entry-gate-south-side.html",
+  "h1": "Police Plaza Entry Gate (South side)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-police-plaza-front-side-2.html": {
+  "title": "Police Plaza, Front Side — Tejgaon & GMG Moor facing LED Billboard, Dhaka | AD PRO",
+  "description": "Police Plaza, Front Side — Tejgaon & GMG Moor facing: 10ft × 13ft LED billboard in Dhaka, facing Tejgaon & GMG Moor, on air 9am-7pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-police-plaza-front-side-2.html",
+  "h1": "Police Plaza, Front Side — Tejgaon & GMG Moor facing",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-police-plaza-front-side.html": {
+  "title": "Police Plaza, Front Side — Gulshan-1 facing LED Billboard, Dhaka | AD PRO",
+  "description": "Police Plaza, Front Side — Gulshan-1 facing: 10ft × 13ft LED billboard in Dhaka, facing Gulshan-1, on air 9am-7pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-police-plaza-front-side.html",
+  "h1": "Police Plaza, Front Side — Gulshan-1 facing",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-police-plaza-gulshan-1-facing.html": {
+  "title": "Police Plaza (Gulshan-1 Facing) LED Billboard, Dhaka | AD PRO",
+  "description": "Police Plaza (Gulshan-1 Facing): 20ft × 30ft LED billboard in Dhaka, facing Gulshan-1, on air 8am-12pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-police-plaza-gulshan-1-facing.html",
+  "h1": "Police Plaza (Gulshan-1 Facing)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-police-plaza-south-side.html": {
+  "title": "Police Plaza (South Side) LED Billboard, Dhaka | AD PRO",
+  "description": "Police Plaza (South Side): 20ft × 30ft LED billboard in Dhaka, facing Hatirjheel & GMG Mor, on air 8am-7pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-police-plaza-south-side.html",
+  "h1": "Police Plaza (South Side)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-sadarghat-launch-terminal.html": {
+  "title": "Sadarghat Launch Terminal LED Billboard, Dhaka | AD PRO",
+  "description": "Sadarghat Launch Terminal: 25ft × 12.5ft LED billboard in Dhaka, facing Parking, on air 9am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-sadarghat-launch-terminal.html",
+  "h1": "Sadarghat Launch Terminal",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-science-lab-circle.html": {
+  "title": "Science Lab Circle LED Billboard, Dhaka | AD PRO",
+  "description": "Science Lab Circle: 20ft × 12ft LED billboard in Dhaka, facing Dhanmondi & City college, on air 7am-7pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-science-lab-circle.html",
+  "h1": "Science Lab Circle",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-shimanto-square-6-led-screens.html": {
+  "title": "Shimanto Square (6 LED Screens) LED Billboard, Dhaka | AD PRO",
+  "description": "Shimanto Square (6 LED Screens): 2.6ft × 4ft LED billboard in Dhaka, facing Dhanmondi, Road-2, on air 9.00am-10.00pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-shimanto-square-6-led-screens.html",
+  "h1": "Shimanto Square (6 LED Screens)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-shohortoli-railway-station-chittagong-entry-gate.html": {
+  "title": "Shohortoli Railway Station, Chittagong (Entry Gate) LED Billboard, Dhaka | AD PRO",
+  "description": "Shohortoli Railway Station, Chittagong (Entry Gate): 15ft × 10ft LED billboard in Dhaka, facing Entry & Exit Gate, on air 7am-7pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-shohortoli-railway-station-chittagong-entry-gate.html",
+  "h1": "Shohortoli Railway Station, Chittagong (Entry Gate)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-sks-tower-entrance-mohakhali.html": {
+  "title": "SKS Tower, Entrance, Mohakhali LED Billboard, Dhaka | AD PRO",
+  "description": "SKS Tower, Entrance, Mohakhali: 11ft × 17ft LED billboard in Dhaka, facing Jahangir Gate & Vip Road, on air 10am-07pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-sks-tower-entrance-mohakhali.html",
+  "h1": "SKS Tower, Entrance, Mohakhali",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-sks-tower-exit-gate-mohakhali.html": {
+  "title": "SKS Tower, Exit Gate, Mohakhali LED Billboard, Dhaka | AD PRO",
+  "description": "SKS Tower, Exit Gate, Mohakhali: 14ft × 20ft LED billboard in Dhaka, facing Rawa Club, on air 10am-7pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-sks-tower-exit-gate-mohakhali.html",
+  "h1": "SKS Tower, Exit Gate, Mohakhali",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-dhaka-sks-tower-flyover-view-mohakhali.html": {
+  "title": "SKS Tower, Flyover View, Mohakhali LED Billboard, Dhaka | AD PRO",
+  "description": "SKS Tower, Flyover View, Mohakhali: 50ft × 30ft LED billboard in Dhaka, facing Mohakhali Flyover, on air 2:00pm-3:00pm. Call for price.",
+  "canonical": "https://adprobd.com/led-dhaka-sks-tower-flyover-view-mohakhali.html",
+  "h1": "SKS Tower, Flyover View, Mohakhali",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-feni-feni.html": {
+  "title": "Feni LED Billboard, Feni | AD PRO",
+  "description": "Feni: 20inch × 40inch LED billboard in Feni, facing Feny City Inside, 12 hours a day. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-feni-feni.html",
+  "h1": "Feni",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-narayanganj-narayanganj.html": {
+  "title": "Narayanganj LED Billboard, Narayanganj | AD PRO",
+  "description": "Narayanganj: 16ft × 10ft LED billboard in Narayanganj, facing Fotulla, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-narayanganj-narayanganj.html",
+  "h1": "Narayanganj",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-rajshahi-rajshahi-new-market.html": {
+  "title": "Rajshahi, New Market LED Billboard, Rajshahi | AD PRO",
+  "description": "Rajshahi, New Market: 8ft × 6ft LED billboard in Rajshahi, facing Shaheb Bazar, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-rajshahi-rajshahi-new-market.html",
+  "h1": "Rajshahi, New Market",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-rajshahi-rajshahi-shaheb-bazar-2-screens-both-side.html": {
+  "title": "Rajshahi, Shaheb Bazar 2 Screens (Both Side) LED Billboard, Rajshahi | AD PRO",
+  "description": "Rajshahi, Shaheb Bazar 2 Screens (Both Side): 16ft × 10ft LED billboard in Rajshahi, facing Shaheb Bazar, on air 10am-10pm. Call for price.",
+  "canonical": "https://adprobd.com/led-rajshahi-rajshahi-shaheb-bazar-2-screens-both-side.html",
+  "h1": "Rajshahi, Shaheb Bazar 2 Screens (Both Side)",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-rangpur-shapla-mor-rangpur.html": {
+  "title": "Shapla Mor, Rangpur LED Billboard, Rangpur | AD PRO",
+  "description": "Shapla Mor, Rangpur: 17ft × 11ft LED billboard in Rangpur, facing Circle, on air 10.00am-10.00pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-rangpur-shapla-mor-rangpur.html",
+  "h1": "Shapla Mor, Rangpur",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-sylhet-sylhet-bondor-bazar.html": {
+  "title": "Sylhet, Bondor Bazar LED Billboard, Sylhet | AD PRO",
+  "description": "Sylhet, Bondor Bazar: 15ft × 10ft LED billboard in Sylhet, facing Circle, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-sylhet-sylhet-bondor-bazar.html",
+  "h1": "Sylhet, Bondor Bazar",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-sylhet-sylhet-chowkideki-point.html": {
+  "title": "Sylhet, Chowkideki Point LED Billboard, Sylhet | AD PRO",
+  "description": "Sylhet, Chowkideki Point: 15ft × 10ft LED billboard in Sylhet, facing Circle, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-sylhet-sylhet-chowkideki-point.html",
+  "h1": "Sylhet, Chowkideki Point",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-sylhet-sylhet-jitu-miah-point.html": {
+  "title": "Sylhet Jitu Miah Point LED Billboard, Sylhet | AD PRO",
+  "description": "Sylhet Jitu Miah Point: 15ft × 10ft LED billboard in Sylhet, facing Circle, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-sylhet-sylhet-jitu-miah-point.html",
+  "h1": "Sylhet Jitu Miah Point",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-sylhet-sylhet-nairpul-point.html": {
+  "title": "Sylhet, Nairpul Point LED Billboard, Sylhet | AD PRO",
+  "description": "Sylhet, Nairpul Point: 15ft × 10ft LED billboard in Sylhet, facing Circle, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-sylhet-sylhet-nairpul-point.html",
+  "h1": "Sylhet, Nairpul Point",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-sylhet-sylhet-rikabi-bazar.html": {
+  "title": "Sylhet Rikabi Bazar LED Billboard, Sylhet | AD PRO",
+  "description": "Sylhet Rikabi Bazar: 15ft × 10ft LED billboard in Sylhet, facing Circle, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-sylhet-sylhet-rikabi-bazar.html",
+  "h1": "Sylhet Rikabi Bazar",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-sylhet-sylhet-surma-point.html": {
+  "title": "Sylhet, Surma Point LED Billboard, Sylhet | AD PRO",
+  "description": "Sylhet, Surma Point: 15ft × 10ft LED billboard in Sylhet, facing Circle, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-sylhet-sylhet-surma-point.html",
+  "h1": "Sylhet, Surma Point",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-sylhet-sylhet-tilaghar-point.html": {
+  "title": "Sylhet, Tilaghar Point LED Billboard, Sylhet | AD PRO",
+  "description": "Sylhet, Tilaghar Point: 15ft × 10ft LED billboard in Sylhet, facing Circle, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-sylhet-sylhet-tilaghar-point.html",
+  "h1": "Sylhet, Tilaghar Point",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "led-sylhet-sylhet-uposohor.html": {
+  "title": "Sylhet, Uposohor LED Billboard, Sylhet | AD PRO",
+  "description": "Sylhet, Uposohor: 15ft × 10ft LED billboard in Sylhet, facing Circle, on air 10am-10pm. Photos, specs and availability — call for price.",
+  "canonical": "https://adprobd.com/led-sylhet-sylhet-uposohor.html",
+  "h1": "Sylhet, Uposohor",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "PropertyValue",
+   "Question",
+   "WebPage"
+  ]
+ },
+ "news-ad-pro-led-network-58-sites.html": {
+  "title": "The AD PRO LED network now runs to 58 sites across ten cities",
+  "description": "The AD PRO LED billboard network: 58 digital sites across ten Bangladeshi cities, now listed publicly with sizes, facings, hours and site photographs.",
+  "canonical": "https://adprobd.com/news-ad-pro-led-network-58-sites.html",
+  "h1": "The AD PRO LED network now runs to 58 sites across ten cities",
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "news-dhaka-traffic-and-why-billboards-work.html": {
+  "title": "Why Dhaka traffic makes billboards work harder than almost anywhere | AD PRO",
+  "description": "Dhaka traffic is why billboard advertising works here. How dwell time, approach angles and signalled junctions turn congestion into attention.",
+  "canonical": "https://adprobd.com/news-dhaka-traffic-and-why-billboards-work.html",
+  "h1": "Why Dhaka traffic makes billboards work harder than almost anywhere",
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "news-fmcg-brands-outdoor-advertising-bangladesh.html": {
+  "title": "An out-of-home playbook for FMCG brands in Bangladesh | AD PRO",
+  "description": "How FMCG brands should buy outdoor advertising in Bangladesh: mental availability, trade visibility, regional coverage and what to put on the screen.",
+  "canonical": "https://adprobd.com/news-fmcg-brands-outdoor-advertising-bangladesh.html",
+  "h1": "An out-of-home playbook for FMCG brands in Bangladesh",
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "news-ooh-advertising-trends-bangladesh.html": {
+  "title": "What is changing in Bangladeshi out-of-home advertising | AD PRO",
+  "description": "Out-of-home advertising trends in Bangladesh: the shift to LED, day-part buying, proof-of-play, and what it means for how you plan a campaign.",
+  "canonical": "https://adprobd.com/news-ooh-advertising-trends-bangladesh.html",
+  "h1": "What is changing in Bangladeshi out-of-home advertising",
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "news-ramadan-eid-outdoor-advertising-bangladesh.html": {
+  "title": "Planning outdoor advertising around Ramadan and Eid in Bangladesh | AD PRO",
+  "description": "How to plan billboard advertising around Ramadan and Eid in Bangladesh: when traffic shifts, when to book, and what actually works on a screen during Iftar week.",
+  "canonical": "https://adprobd.com/news-ramadan-eid-outdoor-advertising-bangladesh.html",
+  "h1": "Planning outdoor advertising around Ramadan and Eid in Bangladesh",
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "news-regional-cities-outdoor-advertising-bangladesh.html": {
+  "title": "Beyond Dhaka: buying out-of-home in Bangladesh’s regional cities | AD PRO",
+  "description": "How to buy billboard advertising in Bangladesh’s regional cities — Chattogram, Sylhet, Rajshahi, Rangpur, Bogura, Cumilla and Cox’s Bazar.",
+  "canonical": "https://adprobd.com/news-regional-cities-outdoor-advertising-bangladesh.html",
+  "h1": "Beyond Dhaka: buying out-of-home in Bangladesh’s regional cities",
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "news.html": {
+  "title": "Outdoor Advertising News and Analysis — Bangladesh | AD PRO",
+  "description": "Seasonal planning, sector playbooks and what is changing in Bangladeshi out-of-home advertising, written by the operator of a 58-site LED network.",
+  "canonical": "https://adprobd.com/news.html",
+  "h1": "The newsroom",
+  "schema": [
+   "Country",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "services.html": {
+  "title": "Outdoor Advertising Services in Bangladesh | AD PRO",
+  "description": "Outdoor advertising services in Bangladesh: LED and static billboards, transit and airport branding, activation, printing and fabrication under one roof.",
+  "canonical": "https://adprobd.com/services.html",
+  "h1": "Outdoor Advertising Services",
+  "schema": [
+   "Country",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "static-billboards.html": {
+  "title": "Static Billboards in Bangladesh — Unipoles and Gantries | AD PRO",
+  "description": "Unipole, gantry and building-wrap billboards across Bangladesh, surveyed, fabricated and mounted in-house. Availability and rates on request — call for price.",
+  "canonical": "https://adprobd.com/static-billboards.html",
+  "h1": "Static Billboards",
+  "schema": [
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "Service",
+   "WebPage"
+  ]
+ },
+ "work-aarong-dinajpur-store-launch.html": {
+  "title": "Aarong in Dinajpur: An LED Truck and a Billboard | AD PRO",
+  "description": "How Aarong announced its Dinajpur store outdoors: a branded LED truck on the town’s streets and a static billboard, both carrying one line and one address.",
+  "canonical": "https://adprobd.com/work-aarong-dinajpur-store-launch.html",
+  "h1": "Aarong in Dinajpur: An LED Truck and a Billboard",
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "work-aarong-noakhali-opening-day.html": {
+  "title": "Aarong in Noakhali: Opening Day at the Shop Door | AD PRO",
+  "description": "Aarong’s store opening in Maijdee, Noakhali on 22 February 2025: a block-print pavilion, a two-minute VR tour and a leaflet carrying one address and one date.",
+  "canonical": "https://adprobd.com/work-aarong-noakhali-opening-day.html",
+  "h1": "Aarong in Noakhali: Opening Day at the Shop Door",
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "work-gulshan-2-royal-enfield-haier.html": {
+  "title": "One Gulshan 2 Screen: Royal Enfield and Haier | AD PRO",
+  "description": "Royal Enfield and Haier on the same LED billboard at Gulshan Circle 2, Dhaka. What each creative does well, and the size and hours of the screen itself.",
+  "canonical": "https://adprobd.com/work-gulshan-2-royal-enfield-haier.html",
+  "h1": "One Gulshan 2 Screen: Royal Enfield and Haier",
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Country",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ },
+ "work.html": {
+  "title": "Outdoor Advertising Case Studies — Bangladesh | AD PRO",
+  "description": "Outdoor advertising campaigns in Bangladesh, photographed where they ran: LED billboards in Dhaka, an LED truck in Dinajpur and a store opening in Noakhali.",
+  "canonical": "https://adprobd.com/work.html",
+  "h1": "Campaigns on the street",
+  "schema": [
+   "Country",
+   "Organization",
+   "PostalAddress",
+   "WebPage"
+  ]
+ }
+}

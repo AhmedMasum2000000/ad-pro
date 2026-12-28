@@ -56,7 +56,7 @@ transition between):
 
 | Route | Purpose |
 | --- | --- |
-| `index.html` | Home — hero, stats, process, client teaser |
+| `index.html` | Home — the planning table (src/build/desk.ts), stats, process, client teaser |
 | `billboards.html` | Inventory hub — format comparison, every site |
 | `static-billboards.html` | Static-only inventory, interlinked from the hub |
 | `digital-billboards.html` | Digital-only inventory, interlinked from the hub |
@@ -85,7 +85,7 @@ page change.
 | `barba.ts` | Page transitions, and the mount/unmount lifecycle for everything below. |
 | `scroll.ts` | Lenis, and the single `--scrollY` custom property everything scroll-reactive reads. |
 | `menu.ts` | Overlay menu **state** — scroll lock, focus trap, Escape, backdrop click, and the explicit close button. The animation is CSS. |
-| `slideshow.ts` | Hero autoplay, pause control, counter. |
+| `desk.ts` | The planning table: scroll-driven camera, the CNG, dragging. |
 | `wgl.ts` | A Canvas 2D ambient field — see "Why not WebGL" below. Entirely decorative and allowed to fail. |
 | `cursorFollower.ts` | The custom cursor: follows the pointer, swells over `.addHover` targets, labels itself over media tiles. |
 | `reveal.ts` | Scroll reveals via one `IntersectionObserver` that unobserves as it goes. |
