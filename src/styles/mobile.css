@@ -688,3 +688,6 @@
 @media (max-width: 767px), (max-width: 1100px) and (orientation: portrait) {
   .banner h1 { font-size: 106px; }
 }
+
+/* Long photo captions wrap instead of running off a phone screen. */
+.article-figure .article-figure__caption > span:only-child { flex-shrink: 1; min-width: 0; text-align: left; }
