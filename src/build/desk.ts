@@ -281,7 +281,7 @@ const finale = (waHref: string): string => `
           <label class="desk__name">Your brand
             <input type="text" maxlength="22" placeholder="Type it and look up" autocomplete="organization" spellcheck="false" data-brand-input />
           </label>
-          <p>Like it? Tell us the city and dates. A written plan comes back within one working day.</p>
+          <p>Like it? Call with your dates. We pick your three best spots and send a free mockup of your ad there.</p>
           <div class="btn-wrapper">
             <a class="btn btn--primary addHover" href="tel:${esc(company.phoneHref)}"><span class="btn__label">Call ${esc(company.phone)}</span></a>
             <a class="btn addHover" href="${waHref}" data-brand-wa rel="noopener noreferrer" target="_blank"><span class="btn__label">WhatsApp</span></a>
@@ -327,14 +327,14 @@ export function buildDesk(waHref: string): string {
         ${prop('bloom', { x: 3640, y: 1440, w: 380, z: 2 }, bloom(LOTUS))}
 
         <div class="desk__item banner" ${at({ x: 2200, y: 1392, w: 1080, r: -1.2, z: 14 })}>
-          <span class="eyebrow">Outdoor advertising, Bangladesh</span>
-          <h1>Be seen where the country actually is</h1>
+          <span class="eyebrow">Be seen where the country actually is</span>
+          <h1>Billboard advertising in Bangladesh</h1>
         </div>
         <div class="desk__item ticket" ${at({ x: 2300, y: 1735, w: 860, r: 0.8, z: 20 })}>
-          <p><b>You already want a billboard. The question is who to trust with it.</b> Digital and static, across Dhaka, Chattogram and Sylhet. Take the drive and check us at every stop.</p>
+          <p><b>Tell us your customers and dates. Get your three best spots, what’s free, and a free mockup.</b> 58 LED screens in 10 cities.</p>
           <div class="btn-wrapper">
-            <a class="btn btn--primary" href="billboards.html" draggable="false"><span class="btn__label">See the inventory</span></a>
-            <a class="btn" href="contact.html" draggable="false"><span class="btn__label">Book a site</span></a>
+            <a class="btn btn--primary" href="tel:${esc(company.phoneHref)}" draggable="false"><span class="btn__label">Call ${esc(company.phoneLocal)}</span></a>
+            <a class="btn" href="billboards.html" draggable="false"><span class="btn__label">See all screens</span></a>
           </div>
         </div>
         ${prop('chai', { x: 1545, y: 1610, w: 170, z: 26 }, '<i></i>')}

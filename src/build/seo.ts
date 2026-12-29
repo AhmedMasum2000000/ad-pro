@@ -6,6 +6,7 @@
  * sees cannot drift apart.
  */
 
+import { areaBySlug, areaPath, type Area } from '../data/areas';
 import {
   billboards,
   boardBySlug,
@@ -19,6 +20,12 @@ import { boardFaqs, boardSummary } from './boardCopy';
 import { faqArticles, faqBySlug } from '../data/faq';
 import { articleBySlug } from '../data/articles';
 import { caseBySlug } from '../data/cases';
+import metroGuide from '../data/metro-rail-advertising-dhaka-bangladesh.json';
+
+/** Questions, subjects and sources of the articles kept as page fragments. */
+const fragments: Record<string, typeof metroGuide> = {
+  'metro-rail-advertising-dhaka-bangladesh': metroGuide,
+};
 
 export interface PageMeta {
   title: string;
@@ -38,6 +45,8 @@ export interface PageMeta {
   board?: string;
   /** Slug of the city whose inventory this page lists. */
   citySlug?: string;
+  /** Slug of the Dhaka area whose screens this page lists. */
+  area?: string;
   /** Slug of the single question this page answers. */
   question?: string;
   /** Emit the index of every question — the answers hub. */
@@ -49,6 +58,7 @@ export interface PageMeta {
   /** Social preview image, relative to the root. Defaults to og-image.jpg. */
   image?: string;
   imageSize?: [number, number];
+  imageAlt?: string;
 }
 
 /*
@@ -219,6 +229,22 @@ function cityNode(slug: string): Record<string, unknown> | null {
   };
 }
 
+function areaNode(area: Area): Record<string, unknown> {
+  const boards = area.boards.flatMap((slug) => boardBySlug(slug) ?? []);
+  return {
+    '@type': 'ItemList',
+    '@id': `${abs(areaPath(area.slug))}#inventory`,
+    name: `LED billboard sites in ${area.name}, Dhaka`,
+    numberOfItems: boards.length,
+    itemListElement: boards.map((b, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: b.title,
+      url: abs(boardPath(b)),
+    })),
+  };
+}
+
 /*
    A page that answers one question is a QAPage, not a FAQPage — FAQPage is
    for a list of them. Getting this right is the difference between being
@@ -251,8 +277,9 @@ function questionNode(slug: string): Record<string, unknown> | null {
 /* An article is an Article: dated, bylined and about a subject rather than a
    question. `datePublished` is the field that makes it eligible to be treated
    as news rather than an undated page.                                     */
-function articleNode(slug: string): Record<string, unknown> | null {
+function articleNode(slug: string, meta: PageMeta): Record<string, unknown> | null {
   const article = articleBySlug(slug);
+  const extra = fragments[slug];
   if (!article) return null;
 
   return {
@@ -267,6 +294,19 @@ function articleNode(slug: string): Record<string, unknown> | null {
     inLanguage: 'en',
     articleSection: article.topic,
     keywords: article.keywords.join(', '),
+    ...(meta.image && meta.imageSize
+      ? {
+          image: {
+            '@type': 'ImageObject',
+            url: abs(meta.image),
+            width: meta.imageSize[0],
+            height: meta.imageSize[1],
+          },
+        }
+      : {}),
+    ...(extra
+      ? { about: extra.about.map((name) => ({ '@type': 'Thing', name })), citation: extra.citation }
+      : {}),
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${abs(`news-${slug}.html`)}#webpage` },
   };
 }
@@ -296,7 +336,7 @@ function breadcrumbs(meta: PageMeta): Record<string, unknown> | null {
   if (!meta.breadcrumbs?.length) return null;
 
   const trail = [{ name: 'Home', path: '' }, ...meta.breadcrumbs, {
-    name: meta.title,
+    name: meta.title.replace(/ \| AD PRO$/, ''),
     path: meta.path,
   }];
 
@@ -349,14 +389,22 @@ export function buildJsonLd(meta: PageMeta): string {
     if (node) graph.push(node);
   }
 
+  const area = meta.area ? areaBySlug(meta.area) : undefined;
+  if (area) {
+    graph.push(areaNode(area));
+    graph.push(faqNode(area.faq));
+  }
+
   if (meta.question) {
     const node = questionNode(meta.question);
     if (node) graph.push(node);
   }
 
   if (meta.article) {
-    const node = articleNode(meta.article);
+    const node = articleNode(meta.article, meta);
     if (node) graph.push(node);
+    const extra = fragments[meta.article];
+    if (extra) graph.push(faqNode(extra.faq));
   }
 
   if (meta.caseStudy) {

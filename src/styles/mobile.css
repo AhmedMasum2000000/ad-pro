@@ -664,3 +664,30 @@
     height: 3px;
   }
 }
+
+/* --- the enquiry section ------------------------------------------------------
+   The offer on the left, the form on the right, on the same light card the
+   contact page uses. */
+.enquiry { scroll-margin-top: 4rem; }
+.enquiry .css-grid-wrapper { align-items: start; }
+.enquiry .checklist { margin-block: 1rem 1.5rem; }
+.enquiry .brief { background: #f4f7fb; border: 0; color: #0b1526; box-shadow: 10px 20px 30px rgb(7 9 14 / .45); }
+.enquiry .brief label { display: block; margin-bottom: .4rem; color: #0b1526; }
+.enquiry .brief :is(input:not([type='checkbox']):not([type='radio']), select) { background: #fff; border-color: #6f7f94; color: #0b1526; color-scheme: light; }
+.enquiry .brief ::placeholder { color: #55647a; opacity: 1; }
+.enquiry .brief :is(input:not([type='checkbox']):not([type='radio']), select)[aria-invalid='true'] { border-color: #b3261e; }
+.enquiry .brief .btn:not(.btn--primary) { border-color: #0b1526; color: #0b1526; }
+.enquiry .brief .btn:not(.btn--primary)::before { background: #0b1526; }
+.enquiry .brief .btn:not(.btn--primary):hover { color: #fff; }
+.enquiry__title { margin: 0; color: #0b1526; }
+.enquiry__note { margin: 0; font-size: var(--small); color: #33425a; }
+.enquiry__err { margin: .4rem 0 0; font-size: var(--small); color: #b3261e; }
+
+/* The home headline carries "Billboard advertising in Bangladesh"; at 121px
+   its last line would not fit the banner on a phone. */
+@media (max-width: 767px), (max-width: 1100px) and (orientation: portrait) {
+  .banner h1 { font-size: 106px; }
+}
+
+/* Long photo captions wrap instead of running off a phone screen. */
+.article-figure .article-figure__caption > span:only-child { flex-shrink: 1; min-width: 0; text-align: left; }

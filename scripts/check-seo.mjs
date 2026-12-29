@@ -87,6 +87,22 @@ for (const [page, was] of Object.entries(baseline)) {
   for (const type of was.schema) if (!now.schema.includes(type)) errors.push(`${page}: lost ${type} structured data`);
 }
 
+// Content rules: short unique descriptions, no figures from the rate card, alt
+// text on every photograph, and no template marker left behind.
+const seen = new Map();
+for (const page of [...pages, '404.html']) {
+  const html = readFileSync(join(dist, page), 'utf8');
+  if (/(?:BDT|Tk\.?|৳) ?[0-9][0-9,]*/.test(html)) errors.push(`${page}: shows a price`);
+  if (html.includes('<!--@')) errors.push(`${page}: has an unfilled template marker`);
+  if (/&lt;\/?(?:a|p|strong|em|span)\b|\{\{/.test(html)) errors.push(`${page}: shows raw markup as text`);
+  for (const [tag] of html.matchAll(/<img\b[^>]*>/g)) if (!attr(tag, 'alt')) errors.push(`${page}: image without alt text ${attr(tag, 'src')}`);
+  const d = built[page]?.description;
+  if (d === undefined) continue;
+  if (d.length > 150) errors.push(`${page}: description is ${d.length} characters, the limit is 150`);
+  if (seen.has(d)) errors.push(`${page}: same description as ${seen.get(d)}`);
+  seen.set(d, page);
+}
+
 const sitemap = readFileSync(join(dist, 'sitemap.xml'), 'utf8');
 const listed = new Set([...sitemap.matchAll(/<loc>https?:\/\/[^/]+\/(?:ad-pro\/)?([^<]*)<\/loc>/g)].map((m) => m[1] || 'index.html'));
 for (const page of pages) {
