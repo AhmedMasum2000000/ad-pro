@@ -94,6 +94,7 @@ for (const page of [...pages, '404.html']) {
   const html = readFileSync(join(dist, page), 'utf8');
   if (/(?:BDT|Tk\.?|৳) ?[0-9][0-9,]*/.test(html)) errors.push(`${page}: shows a price`);
   if (html.includes('<!--@')) errors.push(`${page}: has an unfilled template marker`);
+  if (/&lt;\/?(?:a|p|strong|em|span)\b|\{\{/.test(html)) errors.push(`${page}: shows raw markup as text`);
   for (const [tag] of html.matchAll(/<img\b[^>]*>/g)) if (!attr(tag, 'alt')) errors.push(`${page}: image without alt text ${attr(tag, 'src')}`);
   const d = built[page]?.description;
   if (d === undefined) continue;

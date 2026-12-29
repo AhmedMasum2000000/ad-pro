@@ -11,6 +11,7 @@
  * the office can see which page brought the lead.
  */
 
+import { areaPath, areas } from '../data/areas';
 import { cityGroups, company } from '../data/site';
 import { cityPath } from './seo';
 import { link } from './seoPages';
@@ -90,6 +91,7 @@ export function buildWhere(): string {
             <div class="grid-item grid-60 xsm-grid-100">
               <p>See every screen in a city, with a photo and the exact size.</p>
               <ul class="city-links">${items}</ul>
+              <p>In Dhaka, go straight to your area: ${areas.map((a) => link(areaPath(a.slug), a.name)).join(', ')}.</p>
               <p>Not sure where to start? Read about the ${link('faq-best-billboard-locations-in-dhaka.html', 'best billboard locations in Dhaka')}, or see our ${link('work.html', 'outdoor advertising campaigns')} for Aarong, Royal Enfield and Haier.</p>
             </div>
           </div>

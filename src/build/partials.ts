@@ -45,11 +45,13 @@ import {
   fmtHours,
   fmtResolution,
   fmtSchedule,
+  num,
   parseDimension,
   areaOf,
   pitchOf,
   sizeWords,
 } from './boardCopy';
+import { areaBySlug, areaOfBoard, areaPath, areas } from '../data/areas';
 import { faqArticles } from '../data/faq';
 import { BRIEF_BODY, buildCta, ctaMailto, faqPath, FAQ_HUB } from './faqPages';
 import { abs, boardPath, buildJsonLd, cityPath, type PageMeta } from './seo';
@@ -1118,6 +1120,12 @@ function specRow(label: string, value: string, numeric = false): string {
           </div>`;
 }
 
+/** The way from a screen to the page of its area. */
+function areaLine(slug: string): string {
+  const area = areaOfBoard(slug);
+  return area ? ` See all our ${link(areaPath(area.slug), `billboards in ${area.name}`)}.` : '';
+}
+
 export function buildListing(slug: string): string {
   const board = boardBySlug(slug);
   if (!board) throw new Error(`No billboard with slug "${slug}"`);
@@ -1276,7 +1284,7 @@ export function buildListing(slug: string): string {
               <p class="pull-figure pull-figure--display" aria-hidden="true">${esc(board.facing)}</p>
             </div>
             <div class="grid-item grid-60 xsm-grid-100">
-              <p>${esc(boardAudience(board))} Read next: ${link(...guideFor(slug))}.${alsoFor(slug)}</p>
+              <p>${esc(boardAudience(board))} Read next: ${link(...guideFor(slug))}.${alsoFor(slug)}${areaLine(slug)}</p>
               <div class="btn-wrapper">
                 ${btn('Call for price', `tel:${esc(company.phoneHref)}`, 'btn--primary')}
                 ${btn('WhatsApp', waLink(`Hello AD PRO — is ${board.title} (${board.city}) available? Dates: `), 'btn--accent')}
@@ -1392,7 +1400,23 @@ export function buildCity(slug: string): string {
 
   return `
         ${head}
-
+${
+    slug === 'dhaka'
+      ? `
+        <section class="gl-section gl-padding_lr" data-reveal>
+          <div class="css-grid-wrapper">
+            <div class="grid-item grid-40 xsm-grid-100">
+              <span class="eyebrow">Pick an area</span>
+              <h2 class="accent-title">Dhaka by area</h2>
+            </div>
+            <div class="grid-item grid-60 xsm-grid-100">
+              <ul class="city-links">${areaLinks()}</ul>
+            </div>
+          </div>
+        </section>
+`
+      : ''
+  }
         <section class="gl-section gl-padding_lr">
           ${buildBoards(slug)}
         </section>
@@ -1444,5 +1468,155 @@ export function buildCity(slug: string): string {
           `Booking in ${esc(group.city)}?`,
           'Tell us the dates and we will come back with what is free across the city, with sizes, hours and an all-in cost.',
           `${group.city}, [dates]`,
+        )}`;
+}
+
+/* --- Dhaka areas ----------------------------------------------------------
+   One page per area of Dhaka that people search by name. The inventory and
+   the figures come from boards.json; the words are in src/data/areas.ts.   */
+
+/** Fills {{slug}} with a link to the screen and {{size:slug}} with its size. */
+const areaText = (text: string): string =>
+  text.replace(/\{\{(size:)?([a-z0-9-]+)\}\}/g, (_, size: string | undefined, slug: string) => {
+    const board = boardBySlug(slug);
+    if (!board) throw new Error(`areas.ts names a screen that does not exist: ${slug}`);
+    return size ? num(sizeWords(board)) : link(boardPath(board), shortName(slug));
+  });
+
+/** Links to every area page, for the Dhaka page and the area pages themselves. */
+function areaLinks(except?: string): string {
+  return areas
+    .filter((a) => a.slug !== except)
+    .map(
+      (a) =>
+        `<li>${link(areaPath(a.slug), `Billboards in ${a.name}`)} (${a.boards.length})</li>`,
+    )
+    .join('');
+}
+
+export function buildArea(slug: string): string {
+  const area = areaBySlug(slug);
+  if (!area) throw new Error(`No area with slug "${slug}"`);
+  const boards = area.boards.map((s) => {
+    const board = boardBySlug(s);
+    if (!board) throw new Error(`Area ${slug} lists a screen that does not exist: ${s}`);
+    return board;
+  });
+  const face = (b: Billboard): number => {
+    const d = parseDimension(b.dimension);
+    return d && d.unit === 'ft' ? areaOf(d) : 0;
+  };
+  const largest = [...boards].sort((a, b) => face(b) - face(a))[0];
+  const n = boards.length;
+  const position = areas.findIndex((a) => a.slug === slug);
+
+  const head = pageHead({
+    readout: `DHAKA · ${area.name.toUpperCase()}`,
+    crumbs: [
+      { label: 'Billboards', href: 'billboards.html' },
+      { label: 'Billboards in Dhaka', href: cityPath('dhaka') },
+      { label: area.name },
+    ],
+    eyebrow: `${n} LED site${n === 1 ? '' : 's'}`,
+    title: esc(area.h1),
+    lede: esc(area.lede),
+    buttons: [
+      btn('Call for price', `tel:${esc(company.phoneHref)}`, 'btn--primary'),
+      btn('WhatsApp', waLink(`[ADPRO-billboards-${slug}] Hello AD PRO, what is free in ${area.name}? Dates: `)),
+      btn('Get three best spots', '#enquiry'),
+    ].join('\n          '),
+    aside: `
+        <dl class="glance">
+          <div class="glance__row glance__row--lead">
+            <dt class="glance__label">LED sites</dt>
+            <dd class="glance__value glance__value--lead" data-count>${pad2(n)}</dd>
+          </div>
+          <div class="glance__row">
+            <dt class="glance__label">${n > 1 ? 'Largest face' : 'Each screen'}</dt>
+            <dd class="glance__value">${esc(sizeWords(largest))}</dd>
+          </div>
+          <div class="glance__row">
+            <dt class="glance__label">Artwork</dt>
+            <dd class="glance__value">${esc(largest.format || 'MP4')}</dd>
+          </div>
+        </dl>`,
+  });
+
+  const picks = area.picks
+    .map((p) => `<li><strong>${esc(p.goal)}:</strong> ${areaText(p.text)}</li>`)
+    .join('');
+  const faq = area.faq
+    .map(
+      (f, i) => `
+      <details class="faq__item" data-reveal-item>
+        <summary class="faq__q">${esc(f.q)}<span class="faq__marker" aria-hidden="true"></span></summary>
+        <div class="faq__a"><p>${esc(f.a)}${
+          i === 0 ? ` Read our guide to ${link(COST_PAGE, costWords(position))}.` : ''
+        }</p></div>
+      </details>`,
+    )
+    .join('');
+  const also = area.also.map((s) => link(`led-${s}.html`, screenLabel(s)));
+  const alsoList =
+    also.length > 1 ? `${also.slice(0, -1).join(', ')} and ${also[also.length - 1]}` : also[0];
+
+  return `
+        ${head}
+
+        <section class="gl-section gl-padding_lr">
+          <div class="board-grid">${boards.map(boardCard).join('')}</div>
+        </section>
+
+        <section class="gl-section gl-padding_lr" data-reveal>
+          <div class="css-grid-wrapper">
+            <div class="grid-item grid-40 xsm-grid-100">
+              <span class="eyebrow">The audience</span>
+              <h2 class="accent-title">${esc(area.whoTitle)}</h2>
+            </div>
+            <div class="grid-item grid-60 xsm-grid-100">
+              ${area.who.map((p) => `<p>${p}</p>`).join('\n              ')}
+            </div>
+          </div>
+        </section>
+
+        <section class="gl-section gl-padding_lr" data-reveal>
+          <div class="css-grid-wrapper">
+            <div class="grid-item grid-40 xsm-grid-100">
+              <span class="eyebrow">Choosing</span>
+              <h2 class="accent-title">${esc(area.picksTitle)}</h2>
+            </div>
+            <div class="grid-item grid-60 xsm-grid-100">
+              <ul class="article-list">${picks}</ul>
+              <p>${esc(area.alsoText)} ${alsoList}. Compare them all in our guide to the ${link('faq-best-billboard-locations-in-dhaka.html', 'best billboard locations in Dhaka')}, or see ${link('digital-billboards.html', digitalWords(position))} and ${link('static-billboards.html', 'static billboard rent')}.</p>
+            </div>
+          </div>
+        </section>
+
+        ${buildEnquiry(`billboards-${slug}`, area.formArea)}
+
+        <section class="gl-section gl-padding_lr">
+          <header class="section-head" data-reveal>
+            <span class="eyebrow">Good to know</span>
+            <h2 data-split="words">Questions about ${esc(area.name)}</h2>
+          </header>
+          <div class="faq" data-reveal>${faq}</div>
+        </section>
+
+        <section class="gl-section gl-padding_lr" data-reveal>
+          <div class="css-grid-wrapper">
+            <div class="grid-item grid-40 xsm-grid-100">
+              <span class="eyebrow">Elsewhere</span>
+              <h2 class="accent-title">Other areas of Dhaka</h2>
+            </div>
+            <div class="grid-item grid-60 xsm-grid-100">
+              <ul class="city-links">${areaLinks(slug)}<li>${link(cityPath('dhaka'), 'All billboards in Dhaka')}</li></ul>
+            </div>
+          </div>
+        </section>
+
+        ${buildCta(
+          `Advertising in ${esc(area.name)}?`,
+          'Tell us who your customers are and your dates. You get your three best spots, what is free, and a free mockup of your ad there.',
+          `${area.formArea}, [dates]`,
         )}`;
 }

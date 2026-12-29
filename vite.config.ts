@@ -2,6 +2,7 @@ import { resolve } from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
 import { billboards, cityGroups, company } from './src/data/site';
 import { boardMetaDescription, metaSize } from './src/build/boardCopy';
+import { areaPath, areas } from './src/data/areas';
 import { faqArticles } from './src/data/faq';
 import { buildCta, buildFaqArticle, buildFaqHub, faqPath } from './src/build/faqPages';
 import { articles } from './src/data/articles';
@@ -10,6 +11,7 @@ import { cases } from './src/data/cases';
 import { WORK_HUB, buildCase, buildWorkHub, casePath } from './src/build/casePages';
 import { buildArticle, buildNewsHub, newsPath } from './src/build/newsPages';
 import {
+  buildArea,
   buildBoards,
   buildCity,
   buildCityIndex,
@@ -241,6 +243,22 @@ for (const group of cityGroups) {
   };
 }
 
+// The title and description of an area page come from seo-pages.json below.
+for (const area of areas) {
+  meta[`billboards-${area.slug}`] = {
+    title: area.h1,
+    description: area.lede,
+    path: areaPath(area.slug),
+    namespace: 'area',
+    breadcrumbs: [
+      { name: 'Billboards', path: 'billboards.html' },
+      { name: 'Dhaka', path: cityPath('dhaka') },
+    ],
+    area: area.slug,
+    priority: 0.8,
+  };
+}
+
 // The published title, description and social picture of every page live in
 // src/data/seo-pages.json and win over the ones above.
 for (const [name, page] of Object.entries(meta)) {
@@ -275,6 +293,7 @@ const shellPlugin = (): Plugin => ({
       // so 68 routes share one template each rather than 68 templates.
       if (page.board) html = html.replace('<!--@LISTING-->', buildListing(page.board));
       if (page.citySlug) html = html.replace('<!--@CITY-->', buildCity(page.citySlug));
+      if (page.area) html = html.replace('<!--@AREA-->', buildArea(page.area));
       if (page.question) html = html.replace('<!--@ANSWER-->', buildFaqArticle(page.question));
       if (page.faqHub) html = html.replace('<!--@ANSWERS-->', buildFaqHub());
       if (page.article) html = html.replace('<!--@ARTICLE-->', buildArticle(page.article));

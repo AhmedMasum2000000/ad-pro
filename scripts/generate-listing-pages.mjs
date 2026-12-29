@@ -50,6 +50,7 @@ const slugsFrom = (file) => {
 const faqSlugs = slugsFrom('src/data/faq.ts');
 const newsSlugs = slugsFrom('src/data/articles.ts');
 const caseSlugs = slugsFrom('src/data/cases.ts');
+const areaSlugs = slugsFrom('src/data/areas.ts');
 
 mkdirSync(pagesDir, { recursive: true });
 
@@ -109,6 +110,11 @@ for (const slug of citySlugs) {
   written += 1;
 }
 
+for (const slug of areaSlugs) {
+  writeFileSync(join(pagesDir, `billboards-${slug}.html`), skeleton('area', '<!--@AREA-->'));
+  written += 1;
+}
+
 for (const slug of faqSlugs) {
   writeFileSync(join(pagesDir, `faq-${slug}.html`), skeleton('answer', '<!--@ANSWER-->'));
   written += 1;
@@ -126,6 +132,6 @@ for (const slug of caseSlugs) {
 
 console.log(
   `generate-listing-pages: ${written} routes (${boards.length} sites, ` +
-    `${citySlugs.length} cities, ${faqSlugs.length} answers, ${newsSlugs.length} articles, ` +
+    `${citySlugs.length} cities, ${areaSlugs.length} areas, ${faqSlugs.length} answers, ${newsSlugs.length} articles, ` +
     `${caseSlugs.length} case studies)`,
 );

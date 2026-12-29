@@ -6,6 +6,7 @@
  * sees cannot drift apart.
  */
 
+import { areaBySlug, areaPath, type Area } from '../data/areas';
 import {
   billboards,
   boardBySlug,
@@ -44,6 +45,8 @@ export interface PageMeta {
   board?: string;
   /** Slug of the city whose inventory this page lists. */
   citySlug?: string;
+  /** Slug of the Dhaka area whose screens this page lists. */
+  area?: string;
   /** Slug of the single question this page answers. */
   question?: string;
   /** Emit the index of every question — the answers hub. */
@@ -226,6 +229,22 @@ function cityNode(slug: string): Record<string, unknown> | null {
   };
 }
 
+function areaNode(area: Area): Record<string, unknown> {
+  const boards = area.boards.flatMap((slug) => boardBySlug(slug) ?? []);
+  return {
+    '@type': 'ItemList',
+    '@id': `${abs(areaPath(area.slug))}#inventory`,
+    name: `LED billboard sites in ${area.name}, Dhaka`,
+    numberOfItems: boards.length,
+    itemListElement: boards.map((b, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: b.title,
+      url: abs(boardPath(b)),
+    })),
+  };
+}
+
 /*
    A page that answers one question is a QAPage, not a FAQPage — FAQPage is
    for a list of them. Getting this right is the difference between being
@@ -368,6 +387,12 @@ export function buildJsonLd(meta: PageMeta): string {
   if (meta.citySlug) {
     const node = cityNode(meta.citySlug);
     if (node) graph.push(node);
+  }
+
+  const area = meta.area ? areaBySlug(meta.area) : undefined;
+  if (area) {
+    graph.push(areaNode(area));
+    graph.push(faqNode(area.faq));
   }
 
   if (meta.question) {
