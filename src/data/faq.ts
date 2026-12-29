@@ -58,6 +58,8 @@ export interface FaqArticle {
   body: FaqBlock[];
   /** Slugs of questions a reader would naturally go to next. */
   related: string[];
+  /** Puts the offer and the enquiry form on this answer's page. */
+  enquiry?: boolean;
   /** City slugs whose inventory this question is about, for cross-links. */
   cities?: string[];
 }
@@ -69,10 +71,11 @@ export const faqArticles: FaqArticle[] = [
     question: 'How much does billboard advertising cost in Bangladesh?',
     shortTitle: 'What billboard advertising costs',
     category: 'Costs and budget',
+    enquiry: true,
     shortAnswer:
-      'There is no single rate. Digital LED billboards in Bangladesh are sold by the minute per day, so your cost depends on the site, the screen size, how many minutes a day you take and how long you run. Two screens a kilometre apart can price very differently.',
+      'A digital billboard is priced by the minute per day. A static billboard is priced by the month or year. Five things set the number: the place, the size, the minutes, how long you run and the season.',
     metaDescription:
-      'Billboard advertising cost in Bangladesh, explained honestly: what actually moves the price, what is included, and how to get a real number the same week.',
+      'Billboard advertising cost in Bangladesh: how digital and static prices are worked out, what is included, and how to get a written price fast.',
     keywords: [
       'billboard advertising cost Bangladesh',
       'billboard price in Dhaka',
@@ -80,71 +83,89 @@ export const faqArticles: FaqArticle[] = [
       'OOH advertising budget',
     ],
     body: [
+      { kind: 'h2', text: 'Digital billboard price in Bangladesh' },
+      { kind: 'p', text: 'An LED screen is shared, so you buy minutes. The sum is simple:' },
       {
-        kind: 'p',
-        text: "Let me save you some time. If you have been ringing around for a flat per-month figure, you will keep getting the same frustrating answer, and it is not because anyone is being cagey. It is because a billboard is not a product with a shelf price. It is a position — and positions are not interchangeable.",
+        kind: 'note',
+        text: '<strong>Price per minute × minutes per day × number of days × number of screens</strong>',
       },
       {
         kind: 'p',
-        text: 'Think of it the way you would think about renting retail space. Nobody quotes you "shop, per month" without asking which street. Out-of-home works the same way, except the street is doing the selling.',
+        text: 'Most screens start from 60 minutes a day. Four start from 30. A 20 second advert played for 60 minutes a day is on screen 180 times a day.',
       },
-      { kind: 'h2', text: 'What actually moves the number' },
       {
         kind: 'p',
-        text: 'Five things, roughly in order of how much they matter:',
-      },
-      {
-        kind: 'ol',
-        items: [
-          '<strong>Where the screen is.</strong> A face at Gulshan Circle-2 and a face on a quieter arterial road are not the same product, however similar the spec sheet looks. You are paying for the queue in front of it.',
-          '<strong>How big it is.</strong> Our network runs from a 10 sq ft indoor panel at Shimanto Square to 1,500 sq ft at SKS Tower on the Mohakhali flyover. That is a 150-fold spread in face area, and it shows up in the price.',
-          '<strong>How many minutes a day you take.</strong> Digital is sold by screen time. Sixty minutes a day is the usual minimum. Take more, and the cost per minute tends to soften.',
-          '<strong>How long you run.</strong> A fortnight and a quarter are priced differently, in the direction you would expect.',
-          '<strong>When you book.</strong> Ramadan, Eid, Pohela Boishakh and the run-up to Victory Day are the busiest windows in the Bangladeshi calendar. Demand does what demand does.',
-        ],
+        text: 'See all [digital billboards in Bangladesh](digital-billboards.html) with photos and sizes, or go straight to the [billboards in Dhaka](billboards-dhaka.html).',
       },
       {
         kind: 'photo',
         board: 'dhaka-gulshan-circle-2-east-side-rob-super-market',
-        caption:
-          'Gulshan Circle-2, east side — 40ft × 20ft. Site, size and dwell time are what you are really buying.',
+        caption: 'Gulshan Circle-2, east side: 40ft × 20ft. Site, size and waiting time are what you are really buying.',
       },
-      { kind: 'h2', text: 'What is usually inside the number, and what is not' },
+      { kind: 'h2', text: 'Static billboard price' },
       {
         kind: 'p',
-        text: 'This is where quotes stop being comparable, so it is worth being blunt about it.',
+        text: 'A static billboard is yours alone for the whole booking. The shortest booking is one month. Ask whether printing, fitting and lighting are in the price, because this is where quotes differ most.',
       },
+      {
+        kind: 'p',
+        text: 'Each static site is quoted on its own, in writing, with every cost listed. See [static billboard rent](static-billboards.html).',
+      },
+      { kind: 'h2', text: 'Why is there no price list here?' },
+      {
+        kind: 'p',
+        text: 'Two screens on the same road can cost very different amounts, and prices move with the season. A list cannot tell you which screen suits your customers. A call can. Tell us your customers and dates, and you get your three best spots, what’s free, and a free mockup of your ad there. The price comes in writing within one working day.',
+      },
+      { kind: 'h2', text: 'What changes the price' },
       {
         kind: 'table',
-        caption: 'What a digital out-of-home quote should and should not contain',
-        head: ['Item', 'Digital LED', 'Static print'],
+        caption: 'Five things that change the price of a billboard',
+        head: ['What', 'Why it matters'],
         rows: [
-          ['Media — the screen time itself', 'Included', 'Included'],
-          ['Uploading and scheduling your file', 'Included', 'Not applicable'],
-          ['Printing the skin', 'Not applicable', 'Should be included'],
-          ['Mounting crew and access equipment', 'Not applicable', 'Should be included'],
-          ['Proof that it ran', 'Included — played-spot log', 'Included — dated site photographs'],
-          ['Artwork design, if you have none', 'Quoted separately', 'Quoted separately'],
-          ['Changing the creative mid-run', 'Included, same day', 'A reprint — quoted separately'],
+          ['Place', 'A slow, busy junction such as [Gulshan 2](led-dhaka-gulshan-circle-2-east-side-rob-super-market.html) or the [Mohakhali flyover](led-dhaka-sks-tower-flyover-view-mohakhali.html) costs more than a quieter road'],
+          ['Size', 'Our faces run from about 10 to 1,500 sq ft. [Shimanto Square](led-dhaka-shimanto-square-6-led-screens.html) has the small ones'],
+          ['Minutes per day', 'More minutes cost more in total, but often less per minute. See [how many minutes a day to book](faq-how-many-minutes-per-day-billboard.html)'],
+          ['Length', 'Longer bookings usually get a better rate'],
+          ['Season', '[Ramadan and Eid](news-ramadan-eid-outdoor-advertising-bangladesh.html), Pohela Boishakh and Victory Day fill up first'],
         ],
       },
+      { kind: 'h2', text: 'What a fair quote includes' },
       {
-        kind: 'note',
-        text: 'If a quote is meaningfully cheaper than the others, check whether production and mounting are in it. That is where the difference usually hides.',
+        kind: 'table',
+        caption: 'What to check in a digital or static quote',
+        head: ['Item', 'Digital', 'Static'],
+        rows: [
+          ['The screen time or the site', 'Included', 'Included'],
+          ['Loading your file', 'Included', 'Not needed'],
+          ['Printing and fitting', 'Not needed', 'Should be included, so ask'],
+          ['Proof it ran', 'Play log', 'Dated photos'],
+          ['Artwork design', 'Separate', 'Separate'],
+          ['New artwork during the run', 'Included, same day', 'New print, separate'],
+          ['VAT and tax', 'Ask if it is on top', 'Ask if it is on top'],
+        ],
       },
-      { kind: 'h2', text: 'So why not just publish a rate card?' },
+      { kind: 'h2', text: 'How to spend less' },
+      {
+        kind: 'ul',
+        items: [
+          'Start with one good screen for two weeks, not five screens for two days.',
+          'Pick a smaller screen close to your shop or office. [Billboard advertising for small businesses](faq-can-small-businesses-use-billboards.html) shows how.',
+          'Book outside the festival weeks.',
+          'Send finished artwork in the right [billboard size and format](faq-billboard-artwork-size-and-format.html).',
+        ],
+      },
+      { kind: 'h2', text: 'What is the minimum budget for a billboard?' },
       {
         kind: 'p',
-        text: 'Honestly? Because it would be out of date within the month, and a stale number on a website helps nobody. Rates move with season and occupancy. A published figure would either be so padded it scared people off, or so optimistic that every real quote came in above it — and starting a relationship with a number you have to walk back is a poor way to begin.',
+        text: 'Digital can be booked for one day, so the smallest campaign is one screen, for the minimum minutes, for one day. Read more about the [minimum billboard budget](faq-minimum-budget-billboard-campaign.html).',
       },
+      { kind: 'h2', text: 'Is digital cheaper than static?' },
       {
         kind: 'p',
-        text: 'What we can promise is speed. Give us the cities, the dates and a rough budget band, and you get a written plan — sites, sizes, minutes and an all-in cost — inside one working day. No rate card, no ten-day wait.',
+        text: 'For a few days or weeks, digital usually costs less to start because nothing is printed. For many months in one place, compare both. See [digital vs static billboard](faq-digital-vs-static-billboards.html).',
       },
-      {
-        kind: 'cta',
-        text: 'Tell us the city and the dates and we will tell you what is free and what it costs.',
-      },
+      { kind: 'h2', text: 'Does the price include permission?' },
+      { kind: 'p', text: 'Permission sits with the operator, so ask for it to be confirmed in your quote.' },
     ],
     related: [
       'minimum-budget-billboard-campaign',

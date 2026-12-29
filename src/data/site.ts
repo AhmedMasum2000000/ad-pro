@@ -30,6 +30,8 @@ export const company = {
   email: 'mkt.adpro@gmail.com',
   phone: '+880 1958-503753',
   phoneHref: '+8801958503753',
+  /** The number as people in Bangladesh dial it. */
+  phoneLocal: '01958-503753',
   /** WhatsApp goes to the Director & Head of Marketing, in the shape wa.me wants. */
   whatsapp: '8801763924619',
   whatsappDisplay: '+880 1763-924619',
@@ -396,17 +398,6 @@ export const cities = cityGroups.map((g) => g.city);
 
 export const boardBySlug = (slug: string): Billboard | undefined =>
   billboards.find((b) => b.slug === slug);
-
-/** Sites a visitor would plausibly consider instead of this one: the rest of
-    its city first, then the next city along, which is what makes the network
-    navigable without going back to the hub every time. */
-export function relatedBoards(board: Billboard, limit = 6): Billboard[] {
-  const sameCity = billboards.filter(
-    (b) => b.citySlug === board.citySlug && b.slug !== board.slug,
-  );
-  const elsewhere = billboards.filter((b) => b.citySlug !== board.citySlug);
-  return [...sameCity, ...elsewhere].slice(0, limit);
-}
 
 /* --- format comparison, used on the billboards hub ------------------------ */
 

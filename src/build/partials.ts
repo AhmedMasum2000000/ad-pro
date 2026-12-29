@@ -31,7 +31,6 @@ import {
   nav,
   platforms,
   process as processSteps,
-  relatedBoards,
   services,
   socials,
   stats,
@@ -54,6 +53,8 @@ import {
 import { faqArticles } from '../data/faq';
 import { BRIEF_BODY, buildCta, ctaMailto, faqPath, FAQ_HUB } from './faqPages';
 import { abs, boardPath, buildJsonLd, cityPath, type PageMeta } from './seo';
+import { buildEnquiry, COST_PAGE } from './enquiry';
+import { alsoFor, costWords, digitalWords, guideFor, link, nearbySlugs, screenLabel, shortName } from './seoPages';
 
 export type { PageMeta };
 
@@ -129,6 +130,12 @@ function jpegSize(file: string): { width: number; height: number } | null {
     i += 2 + length;
   }
   return null;
+}
+
+/** Pixel size of a photograph under public/, for the social preview tags. */
+export function imageSize(path: string): [number, number] | undefined {
+  const size = jpegSize(join(PUBLIC, path));
+  return size ? [size.width, size.height] : undefined;
 }
 
 const photos = new Map<string, Photo>();
@@ -289,7 +296,10 @@ export function buildHead(meta: PageMeta): string {
     <meta property="og:image" content="${esc(abs(meta.image ?? 'og-image.jpg'))}" />
     <meta property="og:image:width" content="${meta.imageSize?.[0] ?? 1200}" />
     <meta property="og:image:height" content="${meta.imageSize?.[1] ?? 630}" />
-    <meta name="twitter:image" content="${esc(abs(meta.image ?? 'og-image.jpg'))}" />
+    <meta name="twitter:image" content="${esc(abs(meta.image ?? 'og-image.jpg'))}" />${
+      meta.imageAlt ? `\n    <meta property="og:image:alt" content="${esc(meta.imageAlt)}" />` : ''
+    }
+    <script defer src="/enquiry.js?v=1"></script>
 
     <!-- The intro cover is lifted by the script; without one it must not be there. -->
     <noscript><style>.js-fixed__cover{display:none}body.isLoading{overflow:visible;height:auto}</style></noscript>
@@ -718,7 +728,7 @@ export function buildSitesRail(limit = 12, heading = `${billboards.length} sites
               load: true,
               parallax: 12,
             })}
-            <figcaption class="plate__caption"><span class="rail__title">${displayName(b.name)}</span><span class="rail__meta">${esc(b.city.toUpperCase())} · ${esc(sizeWords(b).toUpperCase())}</span></figcaption>
+            <figcaption class="plate__caption"><span class="rail__title">${esc(screenLabel(b.slug))}</span><span class="rail__meta">${esc(b.city.toUpperCase())} · ${esc(sizeWords(b).toUpperCase())}</span></figcaption>
           </figure>
         </a>
       </li>`,
@@ -1037,7 +1047,7 @@ function boardCard(b: Billboard, index: number): string {
           <span class="board-card__kind">Digital LED</span>
         </div>
         <div class="board-card__body" data-reveal-item>
-          <h3 class="board-card__title" data-scramble>${displayName(b.name)}</h3>
+          <h3 class="board-card__title" data-scramble>${esc(screenLabel(b.slug))}</h3>
           <p class="eyebrow">${esc(b.city)} · ${esc(sizeWords(b))}</p>
           <dl class="board-card__specs">
             <div><dt>Facing</dt><dd>${esc(b.facing)}</dd></div>
@@ -1113,7 +1123,7 @@ export function buildListing(slug: string): string {
   if (!board) throw new Error(`No billboard with slug "${slug}"`);
 
   const group = cityGroups.find((g) => g.slug === board.citySlug);
-  const related = relatedBoards(board);
+  const related = nearbySlugs(slug).flatMap((s) => boardBySlug(s) ?? []);
   const index = billboards.findIndex((b) => b.slug === slug) + 1;
   const schedule = fmtSchedule(board.schedule);
   const hours = fmtHours(board.hours);
@@ -1139,10 +1149,12 @@ export function buildListing(slug: string): string {
 
   const faq = boardFaqs(board)
     .map(
-      (f) => `
+      (f, i) => `
       <details class="faq__item" data-reveal-item>
         <summary class="faq__q">${esc(f.q)}<span class="faq__marker" aria-hidden="true"></span></summary>
-        <div class="faq__a"><p>${esc(f.a)}</p></div>
+        <div class="faq__a"><p>${esc(f.a)}${
+          i === 0 ? ` Read our guide to ${link(COST_PAGE, costWords(index))}.` : ''
+        }</p></div>
       </details>`,
     )
     .join('');
@@ -1160,7 +1172,7 @@ export function buildListing(slug: string): string {
               load: true,
             })}
             <figcaption class="plate__caption">
-              <span class="nearby__title">${displayName(b.name)}</span>
+              <span class="nearby__title">${esc(screenLabel(b.slug))}</span>
               <span class="nearby__meta eyebrow">${esc(b.city)} · ${esc(sizeWords(b))}</span>
             </figcaption>
           </figure>
@@ -1196,7 +1208,7 @@ export function buildListing(slug: string): string {
     readout: `SITE ${pad2(index)} / ${pad2(billboards.length)} · ${board.city.toUpperCase()}`,
     crumbs: [
       { label: 'Billboards', href: 'billboards.html' },
-      { label: board.city, href: cityPath(board.citySlug) },
+      { label: `Billboards in ${board.city}`, href: cityPath(board.citySlug) },
       { label: board.name },
     ],
     eyebrow: `LED billboard · ${board.city}`,
@@ -1252,7 +1264,7 @@ export function buildListing(slug: string): string {
               <p class="pull-figure" aria-hidden="true">${pitch ? `${esc(board.ledModel)} · ${pitch} mm` : esc(sizeWords(board))}</p>
             </div>
             <div class="grid-item grid-60 xsm-grid-100">
-              <p>${esc(boardTechnical(board))}</p>
+              <p>${esc(boardTechnical(board))} See ${link('digital-billboards.html', digitalWords(index))}.</p>
             </div>
           </div>
         </section>
@@ -1264,7 +1276,7 @@ export function buildListing(slug: string): string {
               <p class="pull-figure pull-figure--display" aria-hidden="true">${esc(board.facing)}</p>
             </div>
             <div class="grid-item grid-60 xsm-grid-100">
-              <p>${esc(boardAudience(board))}</p>
+              <p>${esc(boardAudience(board))} Read next: ${link(...guideFor(slug))}.${alsoFor(slug)}</p>
               <div class="btn-wrapper">
                 ${btn('Call for price', `tel:${esc(company.phoneHref)}`, 'btn--primary')}
                 ${btn('WhatsApp', waLink(`Hello AD PRO — is ${board.title} (${board.city}) available? Dates: `), 'btn--accent')}
@@ -1283,13 +1295,14 @@ export function buildListing(slug: string): string {
 
         <section class="gl-section gl-padding_lr">
           <header class="section-head" data-reveal>
-            <span class="eyebrow">${esc(board.city)} and the wider network</span>
+            <span class="eyebrow">Close to this one</span>
             <h2 data-split="words">Other sites you might hold instead</h2>
           </header>
           <ul class="nearby" data-reveal>${nearby}</ul>
           <div class="btn-wrapper">
             ${btn(`All ${esc(board.city)} sites${group ? ` (${group.boards.length})` : ''}`, esc(cityPath(board.citySlug)))}
             ${btn('The full network', 'billboards.html')}
+            ${btn(`Check open dates for ${esc(shortName(slug))}`, 'contact.html')}
           </div>
         </section>
 
@@ -1303,6 +1316,18 @@ export function buildListing(slug: string): string {
 
 /* --- city index ----------------------------------------------------------- */
 
+/** The two guides that belong to a city, as one closing sentence. */
+function cityGuide(slug: string): string {
+  if (slug === 'dhaka') {
+    return `For the capital, read about the ${link('faq-best-billboard-locations-in-dhaka.html', 'best billboard locations in Dhaka')} and ${link('news-dhaka-traffic-and-why-billboards-work.html', 'why Dhaka traffic makes billboards work')}.`;
+  }
+  const first =
+    slug === 'sylhet'
+      ? link('faq-billboard-advertising-in-sylhet.html', 'how to plan billboard advertising in Sylhet')
+      : link('faq-billboard-advertising-in-chattogram.html', 'billboard advertising in Chittagong and other cities');
+  return `Read more on ${first} and ${link('news-regional-cities-outdoor-advertising-bangladesh.html', 'billboard advertising outside Dhaka')}.`;
+}
+
 export function buildCity(slug: string): string {
   const group = cityGroups.find((g) => g.slug === slug);
   if (!group) throw new Error(`No city with slug "${slug}"`);
@@ -1311,7 +1336,7 @@ export function buildCity(slug: string): string {
     .filter((g) => g.slug !== slug)
     .map(
       (g) =>
-        `<li><a class="text-link" href="${esc(cityPath(g.slug))}">${esc(g.city)} (${g.boards.length})</a></li>`,
+        `<li><a class="text-link" href="${esc(cityPath(g.slug))}">Billboards in ${esc(g.city)} (${g.boards.length})</a></li>`,
     )
     .join('');
 
@@ -1390,10 +1415,18 @@ export function buildCity(slug: string): string {
                 The largest face here is <span class="num">${esc(sizeWords(largest))}</span> at ${displayName(largest.name)}.
                 ${n > 1 ? `The smallest is <span class="num">${esc(sizeWords(smallest))}</span> at ${displayName(smallest.name)}, which is the one to take when the message is short and the traffic is close.` : ''}
               </p>
-              <a class="text-link" href="digital-billboards.html">How digital billboards work</a>
+              <p>
+                Prices are worked out screen by screen. Our guide to
+                ${link(COST_PAGE, costWords(n + 1))} shows what moves the number. If you want one
+                face to yourself for a month or more, ask about
+                ${link('static-billboards.html', 'static billboard rent')}, or compare
+                ${link('digital-billboards.html', digitalWords(n))}. ${cityGuide(slug)}
+              </p>
             </div>
           </div>
         </section>
+
+        ${buildEnquiry(`billboards-${slug}`, group.city)}
 
         <section class="gl-section gl-padding_lr" data-reveal>
           <div class="css-grid-wrapper">

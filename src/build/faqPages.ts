@@ -29,6 +29,7 @@ import {
   type FaqBlock,
 } from '../data/faq';
 import { boardPath, cityPath } from './seo';
+import { buildEnquiry, OFFER } from './enquiry';
 
 export const esc = (value: string): string =>
   value
@@ -46,7 +47,9 @@ export const esc = (value: string): string =>
 export const rich = (value: string): string =>
   esc(value)
     .replace(/&lt;(\/?)(strong|em)&gt;/g, '<$1$2>')
-    .replace(/&lt;br \/&gt;/g, '<br />');
+    .replace(/&lt;br \/&gt;/g, '<br />')
+    // [words](page.html) becomes a link, to our own pages only.
+    .replace(/\[([^\]]+)\]\(([\w-]+\.html)\)/g, '<a class="text-link" href="$2">$1</a>');
 
 export const faqPath = (slug: string): string => `faq-${slug}.html`;
 export const FAQ_HUB = 'faq.html';
@@ -239,7 +242,7 @@ function inventoryRail(article: FaqArticle): string {
   const links = groups
     .map(
       (g) =>
-        `<li><a class="text-link" href="${esc(cityPath(g.slug))}">${esc(g.city)} — ${g.boards.length} site${g.boards.length === 1 ? '' : 's'}</a></li>`,
+        `<li><a class="text-link" href="${esc(cityPath(g.slug))}">Billboards in ${esc(g.city)} (${g.boards.length} site${g.boards.length === 1 ? '' : 's'})</a></li>`,
     )
     .join('');
 
@@ -326,8 +329,8 @@ export function buildFaqArticle(slug: string): string {
           eyebrow: article.category,
           title: esc(article.question),
           lede: rich(article.shortAnswer),
-          after: `<div class="btn-wrapper">
-                <a class="btn btn--primary addHover" href="tel:${esc(company.phoneHref)}"><span class="btn__label">Call for price</span></a>
+          after: `${article.enquiry ? `<p class="lede"><strong>${esc(OFFER)}</strong></p>` : ''}<div class="btn-wrapper">
+                <a class="btn btn--primary addHover" href="tel:${esc(company.phoneHref)}"><span class="btn__label">${article.enquiry ? `Call ${esc(company.phoneLocal)}` : 'Call for price'}</span></a>
                 <a class="btn addHover" href="billboards.html"><span class="btn__label">See the sites</span></a>
               </div>`,
         })}
@@ -338,8 +341,12 @@ export function buildFaqArticle(slug: string): string {
           </article>
         </section>
 
+        ${article.enquiry ? buildEnquiry(`faq-${article.slug}`) : ''}
+
         ${inventoryRail(article)}
         ${relatedRail(article)}
+
+        <!--@MORE-->
 
         <section class="gl-section gl-padding_lr" data-reveal>
           <ul class="keyword-rail" aria-label="Topics covered on this page">${keywords}</ul>

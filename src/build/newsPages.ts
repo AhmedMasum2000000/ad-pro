@@ -13,6 +13,8 @@
  * the site nobody ever leaves for the thing being sold.
  */
 
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { cityGroups, company } from '../data/site';
 import { articleBySlug, articles, articlesByDate, type Article } from '../data/articles';
 import { faqBySlug } from '../data/faq';
@@ -122,7 +124,7 @@ function inventoryRail(article: Article): string {
   const links = groups
     .map(
       (g) =>
-        `<li><a class="text-link" href="${esc(cityPath(g.slug))}">${esc(g.city)} — ${g.boards.length} site${g.boards.length === 1 ? '' : 's'}</a></li>`,
+        `<li><a class="text-link" href="${esc(cityPath(g.slug))}">Billboards in ${esc(g.city)} (${g.boards.length} site${g.boards.length === 1 ? '' : 's'})</a></li>`,
     )
     .join('');
 
@@ -152,6 +154,7 @@ function inventoryRail(article: Article): string {
 export function buildArticle(slug: string): string {
   const article = articleBySlug(slug);
   if (!article) throw new Error(`No article with slug "${slug}"`);
+  if (article.fragment) return readFileSync(join(process.cwd(), 'src/data', `${slug}.html`), 'utf8');
 
   return `
         ${articleHead({
@@ -172,6 +175,8 @@ export function buildArticle(slug: string): string {
         ${inventoryRail(article)}
         ${answersRail(article)}
         ${moreArticles(article)}
+
+        <!--@MORE-->
 
         ${buildCta(
           'Reading is the easy part. Tell us the city and the dates.',

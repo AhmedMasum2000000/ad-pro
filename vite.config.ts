@@ -29,11 +29,14 @@ import {
   buildSitesRail,
   buildStats,
   fontPreloadTags,
+  imageSize,
   waLink,
   PRELOAD_FONTS,
   type PageMeta,
 } from './src/build/partials';
 import { boardPath, buildRobots, buildSitemap, cityPath } from './src/build/seo';
+import { applyAlts, applyMore, imageAlt, pageSeo } from './src/build/seoPages';
+import { buildCostTeaser, buildEnquiry, buildWhere } from './src/build/enquiry';
 
 /*
   A multi-page build rather than a client-side router.
@@ -238,6 +241,21 @@ for (const group of cityGroups) {
   };
 }
 
+// The published title, description and social picture of every page live in
+// src/data/seo-pages.json and win over the ones above.
+for (const [name, page] of Object.entries(meta)) {
+  const seo = pageSeo(name);
+  if (!seo) continue;
+  page.title = seo.title;
+  page.description = seo.description;
+  const image = seo.image ?? billboards.find((b) => b.slug === page.board)?.image;
+  if (image) {
+    page.image = image;
+    page.imageSize = imageSize(image);
+    page.imageAlt = imageAlt(image);
+  }
+}
+
 /**
  * Substitutes the shared shell into every page.
  *
@@ -264,7 +282,12 @@ const shellPlugin = (): Plugin => ({
       if (page.namespace === 'work') html = html.replace('<!--@WORK-->', buildWorkHub());
       if (page.namespace === 'news') html = html.replace('<!--@NEWS-->', buildNewsHub());
 
-      return (
+      // Links a page should carry sit above its closing call to action.
+      if (!html.includes('<!--@MORE-->') && page.namespace !== 'notfound') {
+        html = html.replace('<!--@CTA-->', '<!--@MORE-->\n        <!--@CTA-->');
+      }
+
+      const rendered = (
         html
           .replace('<!--@HEAD-->', buildHead(page))
           .replace('<!--@SHELL-->', buildShell())
@@ -272,6 +295,9 @@ const shellPlugin = (): Plugin => ({
           .replace('<!--@STATS-->', buildStats())
           .replace('<!--@SITES_RAIL-->', buildSitesRail())
           .replace('<!--@SITES_RAIL_SHORT-->', buildSitesRail(6, 'Six that are on right now'))
+          .replace('<!--@WHERE-->', buildWhere())
+          .replace('<!--@COST_TEASER-->', buildCostTeaser())
+          .replace('<!--@ENQUIRY-->', buildEnquiry(name))
           .replace('<!--@FORMATS-->', buildFormats())
           .replace('<!--@PROCESS-->', buildProcess())
           .replace('<!--@PROCESS_CONTACT-->', buildProcess('contact'))
@@ -307,6 +333,7 @@ const shellPlugin = (): Plugin => ({
           .replaceAll('<!--@MARQUEE-->', buildMarquee())
           .replace('<!--@FOOTER-->', buildFooter())
       );
+      return applyAlts(applyMore(rendered, name));
     },
   },
   // robots.txt and sitemap.xml are generated from the same page metadata

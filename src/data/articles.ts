@@ -46,9 +46,40 @@ export interface Article {
   /** FAQ slugs this article should hand off to. */
   answers: string[];
   cities?: string[];
+  /**
+   * Body kept as a page fragment in src/data/<slug>.html, for a long guide
+   * with a contents list, sources and its own questions. src/data/<slug>.json
+   * holds the questions, subjects and sources for the structured data.
+   */
+  fragment?: boolean;
 }
 
 export const articles: Article[] = [
+  {
+    slug: 'metro-rail-advertising-dhaka-bangladesh',
+    title: 'Metro rail advertising in Dhaka: the complete guide for brands',
+    shortTitle: 'Metro rail advertising in Dhaka',
+    topic: 'Planning',
+    published: '2026-12-29',
+    standfirst:
+      'Metro rail advertising in Dhaka puts your brand inside the trains and stations of MRT Line 6, which now carries more than 450,000 passengers a day. You book through an agency, which clears the space with the firm holding the rights and the design with the metro authority, DMTCL.',
+    metaDescription:
+      'Metro rail advertising in Dhaka: formats, stations, who holds the rights, what moves the cost, and how to book. Free mockup from AD PRO.',
+    keywords: [
+      'metro rail advertising',
+      'metro rail advertising Dhaka',
+      'metro rail branding Bangladesh',
+      'MRT Line 6 advertising',
+      'metro station advertising',
+      'metro train advertising',
+      'মেট্রোরেল বিজ্ঞাপন',
+    ],
+    readingMinutes: 14,
+    fragment: true,
+    body: [],
+    related: [],
+    answers: [],
+  },
   {
     slug: 'ramadan-eid-outdoor-advertising-bangladesh',
     title: 'Planning outdoor advertising around Ramadan and Eid in Bangladesh',

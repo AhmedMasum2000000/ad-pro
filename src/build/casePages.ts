@@ -104,6 +104,8 @@ export function buildCase(slug: string): string {
             .join('')}</ul>
         </section>
 
+        <!--@MORE-->
+
         ${buildCta(
           'Opening a store or launching a product? Tell us the town and the date.',
           `We will come back with the formats that fit. Call ${company.phone}.`,
