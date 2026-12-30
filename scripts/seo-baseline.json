@@ -1,7 +1,7 @@
 {
  "about.html": {
-  "title": "Outdoor Advertising Agency in Dhaka | About AD PRO",
-  "description": "AD PRO is an outdoor advertising agency in Dhaka, founded in 2019. We run our own LED screens, print shop and mounting crews. See who runs it.",
+  "title": "About AD PRO Communications Limited, Dhaka",
+  "description": "AD PRO Communications Limited, founded in 2019, runs its own LED screens, print shop and mounting crews in Bangladesh. See who leads it.",
   "canonical": "https://adprobd.com/about.html",
   "h1": "The network, and who runs it",
   "schema": [
@@ -27,17 +27,20 @@
   ]
  },
  "billboards-chattogram.html": {
-  "title": "Billboard in Chittagong (Chattogram) | AD PRO",
-  "description": "Chattogram billboard rent: LED screens at Golpahar Mor and Agrabad Circle in Chittagong, with photos and sizes. Call AD PRO for price and dates.",
+  "title": "Billboard in Chittagong: Agrabad, Golpahar | AD PRO",
+  "description": "Rent a digital billboard in Chittagong: LED screens at Agrabad Circle and Golpahar Mor, Chattogram, with photos and sizes. Ask for a free mockup.",
   "canonical": "https://adprobd.com/billboards-chattogram.html",
-  "h1": "LED billboards in Chattogram",
+  "h1": "LED billboards in Chattogram (Chittagong)",
   "schema": [
+   "Answer",
    "BreadcrumbList",
    "Country",
+   "FAQPage",
    "ItemList",
    "ListItem",
    "Organization",
    "PostalAddress",
+   "Question",
    "WebPage"
   ]
  },
@@ -225,17 +228,20 @@
   ]
  },
  "billboards-rajshahi.html": {
-  "title": "Billboard in Rajshahi: LED Sites | AD PRO",
-  "description": "Billboard rent in Rajshahi: LED screens at Shaheb Bazar and Rajshahi New Market, each with a photo and exact size. Ask AD PRO for dates and a price.",
+  "title": "Billboard in Rajshahi: Shaheb Bazar, New Market | AD PRO",
+  "description": "Billboard in Rajshahi: LED screens on both sides of Shaheb Bazar and at New Market, booked by the day. See photos and sizes, then get a free mockup.",
   "canonical": "https://adprobd.com/billboards-rajshahi.html",
   "h1": "LED billboards in Rajshahi",
   "schema": [
+   "Answer",
    "BreadcrumbList",
    "Country",
+   "FAQPage",
    "ItemList",
    "ListItem",
    "Organization",
    "PostalAddress",
+   "Question",
    "WebPage"
   ]
  },
@@ -256,16 +262,19 @@
  },
  "billboards-sylhet.html": {
   "title": "Billboard in Sylhet: 8 LED Sites | AD PRO",
-  "description": "Billboards in Sylhet: 8 LED sites of 15 x 10 ft at Bondor Bazar, Surma Point, Rikabi Bazar, Uposhohor, Nairpul and more. Rent one or the full set.",
+  "description": "Billboard in Sylhet: 8 LED screens of 15 x 10 ft at Bondor Bazar, Surma Point, Rikabi Bazar and more. Rent one or all, with a free mockup of your ad.",
   "canonical": "https://adprobd.com/billboards-sylhet.html",
   "h1": "LED billboards in Sylhet",
   "schema": [
+   "Answer",
    "BreadcrumbList",
    "Country",
+   "FAQPage",
    "ItemList",
    "ListItem",
    "Organization",
    "PostalAddress",
+   "Question",
    "WebPage"
   ]
  },
@@ -312,17 +321,20 @@
  },
  "digital-billboards.html": {
   "title": "Digital Billboard in Dhaka and Bangladesh | AD PRO",
-  "description": "Book a digital billboard in Dhaka or 9 other cities: LED screens sold by the minute per day, artwork changed the same day, and a log of every play.",
+  "description": "Digital billboard rent in Dhaka and 9 other cities: LED screens booked by the day, ads changed the same day and a log of every play. Free mockup.",
   "canonical": "https://adprobd.com/digital-billboards.html",
-  "h1": "Digital Billboards",
+  "h1": "Digital billboards in Dhaka and Bangladesh",
   "schema": [
+   "Answer",
    "BreadcrumbList",
    "Country",
+   "FAQPage",
    "ListItem",
    "Offer",
    "OfferCatalog",
    "Organization",
    "PostalAddress",
+   "Question",
    "Service",
    "WebPage"
   ]
@@ -1961,10 +1973,10 @@
   ]
  },
  "news-ramadan-eid-outdoor-advertising-bangladesh.html": {
-  "title": "Ramadan and Eid Billboard Advertising Guide | AD PRO",
-  "description": "Ramadan advertising in Bangladesh: when traffic moves, when to book your Eid billboard campaign, and what to show between Iftar and Chand Raat.",
+  "title": "Ramadan Advertising in Bangladesh: Eid 2027 Dates | AD PRO",
+  "description": "Ramadan advertising in Bangladesh for 2027: expected dates, a week by week plan for your Eid billboard campaign, and what to show at each hour.",
   "canonical": "https://adprobd.com/news-ramadan-eid-outdoor-advertising-bangladesh.html",
-  "h1": "Planning outdoor advertising around Ramadan and Eid in Bangladesh",
+  "h1": "Ramadan advertising in Bangladesh: plan your Eid 2027 billboard campaign",
   "schema": [
    "Article",
    "BreadcrumbList",
@@ -2004,6 +2016,24 @@
    "WebPage"
   ]
  },
+ "outdoor-advertising-agency-bangladesh.html": {
+  "title": "Outdoor Advertising Agency in Bangladesh | AD PRO",
+  "description": "Outdoor advertising agency in Bangladesh with its own LED screens in 10 cities. Get your three best spots, free dates and a mockup. Call AD PRO.",
+  "canonical": "https://adprobd.com/outdoor-advertising-agency-bangladesh.html",
+  "h1": "Outdoor advertising agency in Bangladesh",
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "Country",
+   "FAQPage",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "Question",
+   "Service",
+   "WebPage"
+  ]
+ },
  "services.html": {
   "title": "Outdoor Advertising Services in Bangladesh | AD PRO",
   "description": "Outdoor advertising services in Bangladesh: LED and static billboards, LED trucks, transit and airport branding, signage, printing and activation.",
@@ -2017,16 +2047,19 @@
   ]
  },
  "static-billboards.html": {
-  "title": "Billboard Rent in Bangladesh: Unipole and Gantry | AD PRO",
-  "description": "Static billboard rent in Bangladesh: unipoles, gantries and building wraps, yours alone for a month or more. We print, mount and photograph it.",
+  "title": "Billboard Rent in Bangladesh: Unipole, Gantry | AD PRO",
+  "description": "Billboard rent in Bangladesh: unipole, gantry, wall and rooftop boards, yours alone by the month. We print, mount and send photos. Free mockup.",
   "canonical": "https://adprobd.com/static-billboards.html",
-  "h1": "Static Billboards",
+  "h1": "Billboard rent in Bangladesh",
   "schema": [
+   "Answer",
    "BreadcrumbList",
    "Country",
+   "FAQPage",
    "ListItem",
    "Organization",
    "PostalAddress",
+   "Question",
    "Service",
    "WebPage"
   ]

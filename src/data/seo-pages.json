@@ -243,13 +243,13 @@
    "image": "boards/dhaka-airport-entrance-banani-facing.jpg"
   },
   "static-billboards": {
-   "title": "Billboard Rent in Bangladesh: Unipole and Gantry | AD PRO",
-   "description": "Static billboard rent in Bangladesh: unipoles, gantries and building wraps, yours alone for a month or more. We print, mount and photograph it.",
+   "title": "Billboard Rent in Bangladesh: Unipole, Gantry | AD PRO",
+   "description": "Billboard rent in Bangladesh: unipole, gantry, wall and rooftop boards, yours alone by the month. We print, mount and send photos. Free mockup.",
    "image": "work/aarong-dinajpur-billboard.jpg"
   },
   "digital-billboards": {
    "title": "Digital Billboard in Dhaka and Bangladesh | AD PRO",
-   "description": "Book a digital billboard in Dhaka or 9 other cities: LED screens sold by the minute per day, artwork changed the same day, and a log of every play.",
+   "description": "Digital billboard rent in Dhaka and 9 other cities: LED screens booked by the day, ads changed the same day and a log of every play. Free mockup.",
    "image": "boards/dhaka-sks-tower-exit-gate-mohakhali.jpg"
   },
   "services": {
@@ -263,8 +263,8 @@
    "image": "work/haier-gulshan-2.jpg"
   },
   "about": {
-   "title": "Outdoor Advertising Agency in Dhaka | About AD PRO",
-   "description": "AD PRO is an outdoor advertising agency in Dhaka, founded in 2019. We run our own LED screens, print shop and mounting crews. See who runs it.",
+   "title": "About AD PRO Communications Limited, Dhaka",
+   "description": "AD PRO Communications Limited, founded in 2019, runs its own LED screens, print shop and mounting crews in Bangladesh. See who leads it.",
    "image": "boards/dhaka-manik-mia-avenue-aarong-signal.jpg"
   },
   "contact": {
@@ -383,8 +383,8 @@
    "image": "boards/dhaka-hotel-radisson-blu.jpg"
   },
   "news-ramadan-eid-outdoor-advertising-bangladesh": {
-   "title": "Ramadan and Eid Billboard Advertising Guide | AD PRO",
-   "description": "Ramadan advertising in Bangladesh: when traffic moves, when to book your Eid billboard campaign, and what to show between Iftar and Chand Raat.",
+   "title": "Ramadan Advertising in Bangladesh: Eid 2027 Dates | AD PRO",
+   "description": "Ramadan advertising in Bangladesh for 2027: expected dates, a week by week plan for your Eid billboard campaign, and what to show at each hour.",
    "image": "boards/dhaka-gulshan-circle-2-east-side-rob-super-market.jpg"
   },
   "news-dhaka-traffic-and-why-billboards-work": {
@@ -469,7 +469,7 @@
   },
   "billboards-sylhet": {
    "title": "Billboard in Sylhet: 8 LED Sites | AD PRO",
-   "description": "Billboards in Sylhet: 8 LED sites of 15 x 10 ft at Bondor Bazar, Surma Point, Rikabi Bazar, Uposhohor, Nairpul and more. Rent one or the full set.",
+   "description": "Billboard in Sylhet: 8 LED screens of 15 x 10 ft at Bondor Bazar, Surma Point, Rikabi Bazar and more. Rent one or all, with a free mockup of your ad.",
    "image": "boards/sylhet-sylhet-jitu-miah-point.jpg"
   },
   "billboards-coxs-bazar": {
@@ -478,13 +478,13 @@
    "image": "boards/coxs-bazar-dolphin-moor-coxs-bazar.jpg"
   },
   "billboards-chattogram": {
-   "title": "Billboard in Chittagong (Chattogram) | AD PRO",
-   "description": "Chattogram billboard rent: LED screens at Golpahar Mor and Agrabad Circle in Chittagong, with photos and sizes. Call AD PRO for price and dates.",
+   "title": "Billboard in Chittagong: Agrabad, Golpahar | AD PRO",
+   "description": "Rent a digital billboard in Chittagong: LED screens at Agrabad Circle and Golpahar Mor, Chattogram, with photos and sizes. Ask for a free mockup.",
    "image": "boards/chattogram-agrabad-circle-chittagong.jpg"
   },
   "billboards-rajshahi": {
-   "title": "Billboard in Rajshahi: LED Sites | AD PRO",
-   "description": "Billboard rent in Rajshahi: LED screens at Shaheb Bazar and Rajshahi New Market, each with a photo and exact size. Ask AD PRO for dates and a price.",
+   "title": "Billboard in Rajshahi: Shaheb Bazar, New Market | AD PRO",
+   "description": "Billboard in Rajshahi: LED screens on both sides of Shaheb Bazar and at New Market, booked by the day. See photos and sizes, then get a free mockup.",
    "image": "boards/rajshahi-rajshahi-new-market.jpg"
   },
   "billboards-bogura": {
@@ -516,6 +516,11 @@
    "title": "Metro Rail Advertising in Dhaka, Bangladesh: Guide | AD PRO",
    "description": "Metro rail advertising in Dhaka: formats, stations, who holds the rights, what moves the cost, and how to book. Free mockup from AD PRO.",
    "image": "images/metro-rail-advertising-dhaka-featured.jpg"
+  },
+  "outdoor-advertising-agency-bangladesh": {
+   "title": "Outdoor Advertising Agency in Bangladesh | AD PRO",
+   "description": "Outdoor advertising agency in Bangladesh with its own LED screens in 10 cities. Get your three best spots, free dates and a mockup. Call AD PRO.",
+   "image": "boards/dhaka-gulshan-circle-2-east-side-amanullah-trade-center.jpg"
   }
  },
  "photoAlt": {
@@ -1359,6 +1364,10 @@
    [
     "news-dhaka-traffic-and-why-billboards-work.html",
     "why Dhaka traffic makes billboards work"
+   ],
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "outdoor advertising company in Dhaka"
    ]
   ],
   "billboards-sylhet": [
@@ -1425,6 +1434,10 @@
    [
     "news-regional-cities-outdoor-advertising-bangladesh.html",
     "billboard advertising outside Dhaka"
+   ],
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "outdoor advertising agency in Bangladesh"
    ]
   ],
   "billboards-rajshahi": [
@@ -1593,7 +1606,7 @@
     "outdoor advertising services"
    ],
    [
-    "about.html",
+    "outdoor-advertising-agency-bangladesh.html",
     "outdoor advertising agency in Dhaka"
    ]
   ],
@@ -1647,6 +1660,10 @@
    [
     "static-billboards.html",
     "static billboard rent"
+   ],
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "billboard advertising agency in Dhaka"
    ]
   ],
   "static-billboards": [
@@ -1677,6 +1694,10 @@
    [
     "digital-billboards.html",
     "digital billboards"
+   ],
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "outdoor advertising agency in Bangladesh"
    ]
   ],
   "services": [
@@ -1707,6 +1728,10 @@
    [
     "faq-billboard-advertising-cost-bangladesh.html",
     "outdoor advertising cost"
+   ],
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "outdoor advertising agency in Dhaka"
    ]
   ],
   "clients": [
@@ -1747,6 +1772,10 @@
    [
     "faq-billboard-permission-and-licence-bangladesh.html",
     "billboard permission"
+   ],
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "outdoor advertising agency in Bangladesh"
    ]
   ],
   "contact": [
@@ -1769,6 +1798,10 @@
    [
     "faq-billboard-artwork-size-and-format.html",
     "artwork size and format"
+   ],
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "outdoor advertising agency in Dhaka"
    ]
   ],
   "faq": [
@@ -1827,6 +1860,10 @@
    [
     "news-ramadan-eid-outdoor-advertising-bangladesh.html",
     "Ramadan advertising in Bangladesh"
+   ],
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "outdoor advertising agency in Bangladesh"
    ]
   ],
   "faq-minimum-budget-billboard-campaign": [
@@ -2591,6 +2628,10 @@
    [
     "digital-billboards.html",
     "digital billboards in Bangladesh"
+   ],
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "outdoor advertising agency in Bangladesh"
    ]
   ],
   "work-aarong-dinajpur-store-launch": [
@@ -2653,6 +2694,34 @@
    [
     "digital-billboards.html",
     "digital billboards in Bangladesh"
+   ]
+  ],
+  "outdoor-advertising-agency-bangladesh": [
+   [
+    "services.html",
+    "outdoor advertising services"
+   ],
+   [
+    "work.html",
+    "outdoor advertising campaigns"
+   ],
+   [
+    "faq-how-to-book-a-billboard-in-bangladesh.html",
+    "how to book a billboard"
+   ],
+   [
+    "faq-transit-and-airport-advertising-bangladesh.html",
+    "airport advertising in Bangladesh"
+   ],
+   [
+    "news-ramadan-eid-outdoor-advertising-bangladesh.html",
+    "Eid billboard campaigns in 2027"
+   ]
+  ],
+  "news-metro-rail-advertising-dhaka-bangladesh": [
+   [
+    "outdoor-advertising-agency-bangladesh.html",
+    "OOH agency in Bangladesh"
    ]
   ]
  },

@@ -2980,3 +2980,10 @@ p.contact-number {
   font-size: var(--display-2);
   line-height: 1;
 }
+
+/* A paragraph after a list keeps its distance, and a guide's parts sit apart. */
+.article-list + p { margin-top: 1.25rem; }
+.guide > * + * { margin-top: 1.25rem; }
+.guide .table-scroll { padding-block: 0; }
+.guide .compare-table th[scope='row'] { white-space: normal; }
+.guide .compare-table td, .guide .compare-table tbody th { line-height: 1.5; }

@@ -20,6 +20,7 @@ import { boardFaqs, boardSummary } from './boardCopy';
 import { faqArticles, faqBySlug } from '../data/faq';
 import { articleBySlug } from '../data/articles';
 import { caseBySlug } from '../data/cases';
+import { guides } from '../data/guides';
 import metroGuide from '../data/metro-rail-advertising-dhaka-bangladesh.json';
 
 /** Questions, subjects and sources of the articles kept as page fragments. */
@@ -47,6 +48,8 @@ export interface PageMeta {
   citySlug?: string;
   /** Slug of the Dhaka area whose screens this page lists. */
   area?: string;
+  /** Route whose guide in src/data/guides.ts this page carries. */
+  guide?: string;
   /** Slug of the single question this page answers. */
   question?: string;
   /** Emit the index of every question — the answers hub. */
@@ -288,7 +291,7 @@ function articleNode(slug: string, meta: PageMeta): Record<string, unknown> | nu
     headline: article.title,
     description: article.standfirst,
     datePublished: article.published,
-    dateModified: article.published,
+    dateModified: article.updated ?? article.published,
     author: { '@id': ORG_ID },
     publisher: { '@id': ORG_ID },
     inLanguage: 'en',
@@ -304,6 +307,7 @@ function articleNode(slug: string, meta: PageMeta): Record<string, unknown> | nu
           },
         }
       : {}),
+    ...(article.sources ? { citation: article.sources.map((s) => s.href) } : {}),
     ...(extra
       ? { about: extra.about.map((name) => ({ '@type': 'Thing', name })), citation: extra.citation }
       : {}),
@@ -393,6 +397,19 @@ export function buildJsonLd(meta: PageMeta): string {
   if (area) {
     graph.push(areaNode(area));
     graph.push(faqNode(area.faq));
+  }
+
+  if (meta.guide) graph.push(faqNode(guides[meta.guide].faq));
+
+  if (meta.namespace === 'agency') {
+    graph.push({
+      '@type': 'Service',
+      name: 'Outdoor advertising',
+      serviceType: 'Outdoor advertising agency',
+      description: meta.description,
+      provider: { '@id': ORG_ID },
+      areaServed: { '@type': 'Country', name: company.country },
+    });
   }
 
   if (meta.question) {

@@ -56,6 +56,7 @@ import { faqArticles } from '../data/faq';
 import { BRIEF_BODY, buildCta, ctaMailto, faqPath, FAQ_HUB } from './faqPages';
 import { abs, boardPath, buildJsonLd, cityPath, type PageMeta } from './seo';
 import { buildEnquiry, COST_PAGE } from './enquiry';
+import { buildGuide, buildGuideFaq } from './guides';
 import { alsoFor, costWords, digitalWords, guideFor, link, nearbySlugs, screenLabel, shortName } from './seoPages';
 
 export type { PageMeta };
@@ -1388,7 +1389,8 @@ export function buildCity(slug: string): string {
     readout: `${group.city.toUpperCase()} · ${pad2(n)} / ${pad2(billboards.length)} SITES`,
     crumbs: [{ label: 'Billboards', href: 'billboards.html' }, { label: group.city }],
     eyebrow: `${n} LED site${n === 1 ? '' : 's'}`,
-    title: `LED billboards in ${esc(group.city)}`,
+    // Chattogram is searched under both names.
+    title: `LED billboards in ${slug === 'chattogram' ? 'Chattogram (Chittagong)' : esc(group.city)}`,
     lede: `Every AD PRO digital screen in ${esc(group.city)}, with the size, the facing and the on-air window for each. Rates are quoted per site — call <span class="num nowrap">${esc(company.phone)}</span> and we will tell you what is open.`,
     buttons: [
       btn('Call for price', `tel:${esc(company.phoneHref)}`, 'btn--primary'),
@@ -1420,6 +1422,7 @@ ${
         <section class="gl-section gl-padding_lr">
           ${buildBoards(slug)}
         </section>
+${buildGuide(`billboards-${slug}`)}
 
         <section class="gl-section gl-padding_lr" data-reveal>
           <div class="css-grid-wrapper">
@@ -1436,8 +1439,12 @@ ${
                 reprint. Every booking closes with a log summary showing when each spot played.
               </p>
               <p>
-                The largest face here is <span class="num">${esc(sizeWords(largest))}</span> at ${displayName(largest.name)}.
-                ${n > 1 ? `The smallest is <span class="num">${esc(sizeWords(smallest))}</span> at ${displayName(smallest.name)}, which is the one to take when the message is short and the traffic is close.` : ''}
+                ${
+                  n > 1 && sizeWords(largest) === sizeWords(smallest)
+                    ? `Every screen here is <span class="num">${esc(sizeWords(largest))}</span>, so one file fits them all.`
+                    : `The largest face here is <span class="num">${esc(sizeWords(largest))}</span> at ${displayName(largest.name)}.
+                ${n > 1 ? `The smallest is <span class="num">${esc(sizeWords(smallest))}</span> at ${displayName(smallest.name)}, which is the one to take when the message is short and the traffic is close.` : ''}`
+                }
               </p>
               <p>
                 Prices are worked out screen by screen. Our guide to
@@ -1451,6 +1458,7 @@ ${
         </section>
 
         ${buildEnquiry(`billboards-${slug}`, group.city)}
+${buildGuideFaq(`billboards-${slug}`)}
 
         <section class="gl-section gl-padding_lr" data-reveal>
           <div class="css-grid-wrapper">

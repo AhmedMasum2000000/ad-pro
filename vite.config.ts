@@ -38,6 +38,8 @@ import {
 } from './src/build/partials';
 import { boardPath, buildRobots, buildSitemap, cityPath } from './src/build/seo';
 import { applyAlts, applyMore, imageAlt, pageSeo } from './src/build/seoPages';
+import { buildGuide, buildGuideFaq } from './src/build/guides';
+import { guides } from './src/data/guides';
 import { buildCostTeaser, buildEnquiry, buildWhere } from './src/build/enquiry';
 
 /*
@@ -89,6 +91,14 @@ const meta: Record<string, PageMeta> = {
     namespace: 'digital-billboards',
     breadcrumbs: [{ name: 'Billboards', path: 'billboards.html' }],
     service: 'digital-billboards',
+    priority: 0.85,
+  },
+  'outdoor-advertising-agency-bangladesh': {
+    title: 'Outdoor Advertising Agency in Bangladesh',
+    description: 'An outdoor advertising agency in Dhaka with its own LED screens in ten cities.',
+    path: 'outdoor-advertising-agency-bangladesh.html',
+    namespace: 'agency',
+    breadcrumbs: [{ name: 'Services', path: 'services.html' }],
     priority: 0.85,
   },
   services: {
@@ -259,6 +269,8 @@ for (const area of areas) {
   };
 }
 
+for (const name of Object.keys(guides)) meta[name].guide = name;
+
 // The published title, description and social picture of every page live in
 // src/data/seo-pages.json and win over the ones above.
 for (const [name, page] of Object.entries(meta)) {
@@ -316,6 +328,8 @@ const shellPlugin = (): Plugin => ({
           .replace('<!--@SITES_RAIL_SHORT-->', buildSitesRail(6, 'Six that are on right now'))
           .replace('<!--@WHERE-->', buildWhere())
           .replace('<!--@COST_TEASER-->', buildCostTeaser())
+          .replace('<!--@GUIDE-->', () => buildGuide(name))
+          .replace('<!--@GUIDE_FAQ-->', () => buildGuideFaq(name))
           .replace('<!--@ENQUIRY-->', buildEnquiry(name))
           .replace('<!--@FORMATS-->', buildFormats())
           .replace('<!--@PROCESS-->', buildProcess())

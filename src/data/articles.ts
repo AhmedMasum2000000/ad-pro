@@ -34,6 +34,10 @@ export interface Article {
   topic: ArticleTopic;
   /** ISO date. Drives the Article schema and the visible dateline. */
   published: string;
+  /** ISO date of the last real rewrite, when there was one. */
+  updated?: string;
+  /** Pages outside this site that a dated or official fact rests on. */
+  sources?: { label: string; href: string }[];
   /** One or two sentences under the headline on the card and the page. */
   standfirst: string;
   metaDescription: string;
@@ -82,92 +86,151 @@ export const articles: Article[] = [
   },
   {
     slug: 'ramadan-eid-outdoor-advertising-bangladesh',
-    title: 'Planning outdoor advertising around Ramadan and Eid in Bangladesh',
-    shortTitle: 'Advertising around Ramadan and Eid',
+    title: 'Ramadan advertising in Bangladesh: plan your Eid 2027 billboard campaign',
+    shortTitle: 'Ramadan and Eid 2027',
     topic: 'Planning',
     published: '2026-01-14',
+    updated: '2026-12-30',
     standfirst:
-      'The busiest and strangest weeks in the Bangladeshi out-of-home calendar. Traffic patterns invert, demand spikes, and the brands that plan backwards from Chand Raat get the sites the rest are still asking about.',
+      'Ramadan 2027 is expected to start in Bangladesh on 9 February, and Eid-ul-Fitr to fall on 10 March. Traffic moves to new hours, the good sites fill early, and the brands that plan backwards from Chand Raat get the places the rest are still asking about.',
     metaDescription:
-      'How to plan billboard advertising around Ramadan and Eid in Bangladesh: when traffic shifts, when to book, and what actually works on a screen during Iftar week.',
+      'Ramadan advertising in Bangladesh for 2027: the expected dates, a week by week plan, and what to show at each hour.',
     keywords: [
       'Ramadan advertising Bangladesh',
       'Eid billboard campaign',
-      'seasonal OOH planning',
+      'Ramadan 2027 advertising',
+      'Eid 2027 campaign Bangladesh',
       'Chand Raat advertising',
     ],
-    readingMinutes: 7,
+    readingMinutes: 9,
     body: [
       {
         kind: 'p',
-        text: 'If you only run one out-of-home campaign a year in Bangladesh, this is probably the window. It is also the one where the usual rules bend hardest, so it repays a bit of planning.',
+        text: 'If you run only one outdoor campaign a year in Bangladesh, this is probably the time. It is also the time when the usual rules bend the most, so a little planning pays back.',
       },
-      { kind: 'h2', text: 'The traffic inverts, and most plans ignore it' },
+      { kind: 'h2', text: 'Ramadan and Eid 2027 dates in Bangladesh' },
+      {
+        kind: 'table',
+        caption: 'Expected dates. Each one depends on the moon and can move by a day.',
+        head: ['Day', 'Expected date', 'What it means for your ad'],
+        rows: [
+          ['First day of Ramadan', 'Tuesday, 9 February 2027', 'Your Ramadan message should already be up'],
+          ['Last ten days begin', 'About Monday, 1 March', 'Switch to your shopping offer'],
+          ['Jumatul Bida', 'Friday, 5 March', 'The last Friday before Eid, big for shopping'],
+          ['Government Eid holiday', 'Monday, 8 March to Friday, 12 March', 'Offices close and many people travel home'],
+          ['Chand Raat', 'Tuesday, 9 March', 'Late-night crowds at markets and malls'],
+          ['Eid-ul-Fitr', 'Wednesday, 10 March', 'Show your Eid greeting'],
+          ['Eid-ul-Azha', 'Monday, 17 May', 'A second season to plan for'],
+        ],
+      },
       {
         kind: 'p',
-        text: 'For eleven months of the year the shape of a Dhaka day is familiar: a heavy morning peak, a grinding evening one. During Ramadan that changes. The morning softens. The pre-Iftar window becomes the most concentrated movement of the day — everybody trying to get somewhere before the call. And then, remarkably, the city comes back out afterwards, and stays out late.',
+        text: 'If the moon is not seen on 9 March, Ramadan runs for 30 days, Chand Raat moves to 10 March and Eid to Thursday, 11 March. On a digital screen we can change the file the same day, so you do not have to guess.',
+      },
+      { kind: 'h2', text: 'A week by week plan for your Eid billboard campaign' },
+      {
+        kind: 'table',
+        caption: 'Working back from the first day of Ramadan, 9 February 2027',
+        head: ['When', 'Do this'],
+        rows: [
+          ['By 10 January', 'Choose your cities and areas, and ask what is free'],
+          ['By 20 January', 'Confirm the sites. The best ones are often gone weeks before Ramadan'],
+          ['By 1 February', 'Approve the artwork. A printed board needs five to seven working days'],
+          ['By 7 February', 'Go live, so people see you from the first day'],
+          ['By 26 February', 'Send your second file, with the Eid offer for the last ten days'],
+          ['9 and 10 March', 'Switch to the Eid greeting when the moon is seen'],
+        ],
       },
       {
         kind: 'p',
-        text: 'A media plan built on ordinary commute assumptions will therefore put its weight in the wrong hours. On digital, that is a scheduling fix rather than a booking one — which is one of the strongest arguments for taking screens rather than print in this period.',
+        text: 'Late already? A [digital billboard](digital-billboards.html) can go live 24 to 48 hours after you approve the artwork, if the screen is free. A [static billboard](static-billboards.html) needs longer, so start with the printing date.',
+      },
+      { kind: 'h2', text: 'The traffic changes its hours' },
+      {
+        kind: 'p',
+        text: 'For eleven months of the year a Dhaka day looks the same: a heavy morning and a slow evening. In Ramadan the morning softens. The hours before Iftar become the busiest of the day, because everybody wants to get somewhere before the call. Then the city comes back out and stays out late.',
       },
       {
         kind: 'table',
         caption: 'How a Ramadan day differs from an ordinary one',
-        head: ['Window', 'Ordinary week', 'During Ramadan'],
+        head: ['Hours', 'Ordinary week', 'During Ramadan'],
         rows: [
-          ['Morning', 'Heaviest peak', 'Lighter, later start'],
+          ['Morning', 'Heaviest traffic', 'Lighter, and it starts later'],
           ['Midday', 'Steady errands', 'Quiet'],
-          ['Pre-Iftar', 'Unremarkable', 'The densest movement of the day'],
-          ['Post-Iftar', 'Winding down', 'Second peak — social, retail, family'],
-          ['Late night', 'Thin', 'Substantial, especially the last ten days'],
+          ['Before Iftar', 'Nothing special', 'The busiest hours of the day'],
+          ['After Iftar', 'Slowing down', 'A second peak: shopping, family, friends'],
+          ['Late night', 'Thin', 'Busy, above all in the last ten days'],
         ],
       },
-      { kind: 'h2', text: 'Book earlier than feels necessary' },
       {
         kind: 'p',
-        text: 'The best faces for this window are usually gone weeks before it opens. If you are ringing around in the second week of Ramadan you are choosing from what is left, and what is left is left for a reason.',
-      },
-      {
-        kind: 'p',
-        text: 'My rule of thumb: have the sites confirmed before Ramadan begins, and have the artwork approved a week before that. It sounds early. It is the difference between the position you wanted and the position you settled for.',
+        text: 'So a plan built on normal rush hours puts your ad in the wrong part of the day. On a digital screen you fix that with the schedule. Check the closing time of each screen too, because some stop at 7pm and others run until 11pm. The hours are on every [screen page](billboards.html).',
       },
       {
         kind: 'photo',
         board: 'dhaka-gulshan-circle-2-east-side-rob-super-market',
-        caption:
-          'Gulshan Circle-2 — the kind of face that is spoken for long before the season starts.',
+        caption: 'Gulshan Circle 2. A site like this is taken long before the season starts.',
       },
-      { kind: 'h2', text: 'What to actually say' },
+      { kind: 'h2', text: 'What to say, hour by hour' },
       {
         kind: 'p',
-        text: 'Two failure modes, both common. The first is generic goodwill: a greeting, a moon, a logo, nothing else. Warm, forgettable, indistinguishable from the nine other brands doing the same thing on the same road.',
-      },
-      {
-        kind: 'p',
-        text: 'The second is the opposite — cramming a full retail offer into a moment when people are not shopping, they are commuting to break a fast.',
+        text: 'Two mistakes are common. The first is a greeting with a moon and a logo and nothing else, the same as nine other brands on the road. The second is a full price list shown to people who are hurrying home to break their fast.',
       },
       {
         kind: 'ul',
         items: [
-          '<strong>Pre-Iftar hours:</strong> immediacy. What is open, what is near, what can be collected on the way home.',
-          '<strong>Post-Iftar and late:</strong> the softer work — family, gifting, the brand rather than the offer.',
-          '<strong>The last ten days:</strong> shopping intent peaks. This is where a straight retail message earns its place.',
-          '<strong>Chand Raat and Eid:</strong> greetings work, but only if the brand is unmistakably yours at a glance.',
+          '<strong>Before Iftar:</strong> be useful. What is open, what is near, what they can pick up on the way home.',
+          '<strong>After Iftar and late:</strong> family, gifts, and the brand more than the offer.',
+          '<strong>The last ten days:</strong> people are shopping, so a clear offer earns its place here.',
+          '<strong>Chand Raat and Eid:</strong> a greeting works when people know at a glance that it is yours.',
         ],
       },
       {
         kind: 'note',
-        text: 'Day-parting costs nothing extra in media on digital — the same booking can carry two files. It is the single most under-used capability in this market.',
+        text: 'One digital booking can carry two files, one for before Iftar and one for after. Few brands use this, so ask for it.',
       },
-      { kind: 'h2', text: 'And the week after' },
+      { kind: 'h2', text: 'Which places suit which brand' },
+      {
+        kind: 'ul',
+        items: [
+          '<strong>Fashion, shoes and jewellery:</strong> shopping areas such as [Dhanmondi](billboards-dhaka-dhanmondi.html), [Mirpur](billboards-dhaka-mirpur.html) and [Karwan Bazar](billboards-dhaka-karwan-farmgate.html), with Bashundhara City beside it.',
+          '<strong>Banks, cards and mobile payment:</strong> [Gulshan](billboards-dhaka-gulshan.html) and [Banani](billboards-dhaka-banani.html).',
+          '<strong>Travel and transport:</strong> [Mohakhali](billboards-dhaka-mohakhali.html), and the station and launch terminal screens on the [Dhaka page](billboards-dhaka.html), in the week people travel home.',
+          '<strong>Restaurants and Iftar offers:</strong> one screen close to your own door.',
+          '<strong>Brands that sell across the country:</strong> add [Sylhet](billboards-sylhet.html), [Chattogram](billboards-chattogram.html) and [Rajshahi](billboards-rajshahi.html), because many families spend Eid outside Dhaka.',
+        ],
+      },
+      { kind: 'h2', text: 'And the week after Eid' },
       {
         kind: 'p',
-        text: 'Everybody stops on Eid. The city empties, then refills, and for about a week afterwards the roads are quieter and the screens are cheaper to hold. If your category has any post-Eid relevance — travel, home, electronics, anything bought with Eid money — that lull is quietly one of the better-value windows in the year.',
+        text: 'The city empties, then fills again, and the roads are quieter for about a week. If you sell travel, things for the home, electronics or anything people buy with Eid money, ask us about that week. Fewer brands want it.',
+      },
+      { kind: 'h2', text: 'Common questions' },
+      {
+        kind: 'p',
+        text: '<strong>When should I book a billboard for Eid 2027?</strong> Confirm your sites by about 20 January 2027, before Ramadan is expected to start on 9 February.',
+      },
+      {
+        kind: 'p',
+        text: '<strong>What does an Eid billboard campaign cost?</strong> It depends on the place, the size, the minutes per day and the number of days, and the weeks before Eid fill first. Our guide to [billboard advertising cost](faq-billboard-advertising-cost-bangladesh.html) explains each part. Send your dates and you get a written price within one working day.',
+      },
+      {
+        kind: 'p',
+        text: '<strong>Can I book only the last ten days of Ramadan?</strong> Yes, on a digital screen, because it is booked by the day. Those days fill first, so ask early.',
       },
       {
         kind: 'cta',
-        text: 'Planning for the season? The good sites go early — tell us the dates now.',
+        text: 'Planning for Eid 2027? Tell us your customers and dates. Get your three best spots and a free mockup.',
+      },
+    ],
+    sources: [
+      {
+        label: 'Public holidays 2027, from the Ministry of Public Administration’s list (Prothom Alo, 5 November 2026)',
+        href: 'https://en.prothomalo.com/bangladesh/dv8n7bn17x',
+      },
+      {
+        label: 'Islamic Foundation Sehri and Iftar timetable for Ramadan 2027 (Star News, in Bangla)',
+        href: 'https://starnews.com.bd/others/31494/islamic-foundation-releases-sehri-and-iftar-schedule-for-ramadan-2027.html',
       },
     ],
     related: [

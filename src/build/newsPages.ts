@@ -38,7 +38,11 @@ export function formatDate(iso: string): string {
 function dateline(article: Article): string {
   return `
           <p class="dateline">
-            <time datetime="${esc(article.published)}">${esc(formatDate(article.published))}</time>
+            ${
+              article.updated
+                ? `<span>Updated <time datetime="${esc(article.updated)}">${esc(formatDate(article.updated))}</time></span>`
+                : `<time datetime="${esc(article.published)}">${esc(formatDate(article.published))}</time>`
+            }
             <span aria-hidden="true">·</span>
             <span>${article.readingMinutes} min read</span>
             <span aria-hidden="true">·</span>
@@ -149,6 +153,15 @@ function inventoryRail(article: Article): string {
         </section>`;
 }
 
+function sourceList(article: Article): string {
+  if (!article.sources?.length) return '';
+  const items = article.sources
+    .map((s) => `<li><a class="text-link" href="${esc(s.href)}" rel="noopener noreferrer" target="_blank">${esc(s.label)}</a></li>`)
+    .join('');
+  return `<h2 class="article-h2">Sources</h2>
+            <ul class="article-list">${items}</ul>`;
+}
+
 /* --- the article page ------------------------------------------------------- */
 
 export function buildArticle(slug: string): string {
@@ -158,7 +171,7 @@ export function buildArticle(slug: string): string {
 
   return `
         ${articleHead({
-          readout: `NEWS · ${formatDate(article.published).toUpperCase()}`,
+          readout: `NEWS · ${formatDate(article.updated ?? article.published).toUpperCase()}`,
           crumbs: [{ label: 'News', href: NEWS_HUB }, { label: article.shortTitle }],
           eyebrow: article.topic,
           title: esc(article.title),
@@ -169,6 +182,7 @@ export function buildArticle(slug: string): string {
         <section class="gl-section gl-padding_lr">
           <article class="article" data-reveal>
             ${article.body.map(renderBlock).join('\n')}
+            ${sourceList(article)}
           </article>
         </section>
 
